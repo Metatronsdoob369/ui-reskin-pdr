@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "repo": {
+    "root": "/Users/joewales/signal",
+    "name": "signal",
+    "commit": "d0b7bd3151e8c15b12019aa8fe34be57fc353a89",
+    "statusClean": true
+  },
+  "product": {
+    "name": "signal",
+    "title": "Signal",
+    "readme": "README.md"
+  },
+  "framework": {
+    "id": "next",
+    "name": "Next.js",
+    "version": "16.2.6",
+    "evidence": [
+      "package.json"
+    ]
+  },
+  "styling": {
+    "id": "tailwind-v4",
+    "name": "Tailwind CSS v4",
+    "version": "^4",
+    "customProperties": true,
+    "evidence": [
+      "postcss.config.mjs",
+      "src/app/globals.css"
+    ]
+  },
+  "routes": [
+    {
+      "path": "/",
+      "file": "src/app/page.tsx",
+      "kind": "next-app",
+      "importCount": 0,
+      "importers": []
+    },
+    {
+      "path": "/dashboard",
+      "file": "src/app/dashboard/page.tsx",
+      "kind": "next-app",
+      "importCount": 0,
+      "importers": []
+    },
+    {
+      "path": "/dashboard/[token]",
+      "file": "src/app/dashboard/[token]/page.tsx",
+      "kind": "next-app",
+      "importCount": 0,
+      "importers": []
+    }
+  ],
+  "routesMeta": {
+    "total": 3,
+    "limit": 80,
+    "truncated": false
+  },
+  "components": [
+    {
+      "name": "RegisterForm",
+      "file": "src/app/register-form.tsx",
+      "importCount": 1,
+      "importers": [
+        "src/app/page.tsx"
+      ]
+    },
+    {
+      "name": "AppGlobalError",
+      "file": "src/app/global-error.tsx",
+      "importCount": 0,
+      "importers": []
+    },
+    {
+      "name": "AppLayout",
+      "file": "src/app/layout.tsx",
+      "importCount": 0,
+      "importers": []
+    }
+  ],
+  "cap": {
+    "limit": 40,
+    "componentTotal": 3,
+    "applied": false
+  },
+  "tokens": {
+    "color": [
+      {
+        "name": "--paper",
+        "value": "#f7f4ef",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "--ink",
+        "value": "#141414",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "--muted",
+        "value": "#5c5c5c",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "--line",
+        "value": "#d9d2c7",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "--accent",
+        "value": "#1f4d3a",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "--background",
+        "value": "var(--paper)",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "--foreground",
+        "value": "var(--ink)",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "--color-background",
+        "value": "var(--background)",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "--color-foreground",
+        "value": "var(--foreground)",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "literal",
+        "value": "#f7f4ef",
+        "file": "src/app/global-error.tsx",
+        "count": 2
+      },
+      {
+        "name": "literal",
+        "value": "#141414",
+        "file": "src/app/global-error.tsx",
+        "count": 2
+      },
+      {
+        "name": "literal",
+        "value": "#5c5c5c",
+        "file": "src/app/global-error.tsx",
+        "count": 1
+      }
+    ],
+    "type": [
+      {
+        "name": "--font-sans",
+        "value": "var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif",
+        "file": "src/app/globals.css"
+      },
+      {
+        "name": "--font-mono",
+        "value": "var(--font-plex-mono), ui-monospace, monospace",
+        "file": "src/app/globals.css"
+      }
+    ],
+    "spacing": [],
+    "radius": [],
+    "motion": [],
+    "utilities": {
+      "spacing": [
+        {
+          "name": "px-4",
+          "count": 40,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        },
+        {
+          "name": "py-3",
+          "count": 40,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        },
+        {
+          "name": "mt-2",
+          "count": 8,
+          "file": "src/app/page.tsx"
+        },
+        {
+          "name": "mt-1",
+          "count": 7,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        },
+        {
+          "name": "mt-10",
+          "count": 7,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        },
+        {
+          "name": "mt-3",
+          "count": 7,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        },
+        {
+          "name": "mt-4",
+          "count": 7,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        },
+        {
+          "name": "px-6",
+          "count": 6,
+          "file": "src/app/page.tsx"
+        }
+      ],
+      "radius": [],
+      "motion": [
+        {
+          "name": "transition",
+          "count": 1,
+          "file": "src/app/register-form.tsx"
+        }
+      ],
+      "color": [
+        {
+          "name": "bg-white",
+          "count": 10,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        },
+        {
+          "name": "text-red-700",
+          "count": 3,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        },
+        {
+          "name": "text-amber-700",
+          "count": 2,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        },
+        {
+          "name": "text-emerald-700",
+          "count": 2,
+          "file": "src/app/dashboard/[token]/page.tsx"
+        }
+      ]
+    }
+  },
+  "scan": {
+    "filesRead": 58,
+    "fileLimitHit": false
+  }
+}

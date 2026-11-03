@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Superdesign",
+    "url": "https://superdesign.dev",
+    "preston_says": "He rated Superdesign (https://superdesign.dev) highly ('DOPE').",
+    "verified_on_site": "Title: 'Superdesign - AI Product Design Agent | UI from a Prompt'. Description: turns natural-language prompts into UI mockups, components and full designs on an infinite canvas; free to start. Fetched 2026-10-30 (curl of live homepage; title + meta description read)",
+    "best_for_cosine": "Rated highly ('DOPE') by Preston. Per its site it generates UI mockups and components from prompts on an infinite canvas, which suits fast prospect-demo drafting. Speed tool for lowering ticket time on throwaway prospect demos, not a pivot from the real Three.js/WebGL/scroll-world Cosine work.",
+    "status": "recommend"
+  },
+  {
+    "name": "Design Atlas (49-style JSON specs)",
+    "url": null,
+    "preston_says": "Examples he called generic: Design Atlas, design.dev. / Also cover Design Atlas (49 styles with JSON specs for colors, type, shapes and section rhythm) and design.dev as fast scaffolds for demos. They're still generic in look, so demo-only.",
+    "verified_on_site": "not verified: no URL known for the 49-style JSON-spec Design Atlas. https://ressources.fof.tg/ (also titled 'Design Atlas') was checked 2026-10-31 and showed no 49 styles or JSON specs for colors, type, shapes or section rhythm in its server HTML.",
+    "best_for_cosine": "Per Preston: 49 styles with JSON specs for colors, type, shapes and section rhythm, usable as a fast demo scaffold. Still generic in look, so demo-only. Speed tool for lowering ticket time on throwaway prospect demos, not a pivot from the real Three.js/WebGL/scroll-world Cosine work.",
+    "status": "demo-only"
+  },
+  {
+    "name": "design.dev",
+    "url": "https://design.dev",
+    "preston_says": "Examples he called generic: Design Atlas, design.dev. / ...design.dev as fast scaffolds for demos. They're still generic in look, so demo-only.",
+    "verified_on_site": "Title: 'AI Agent Tools & UI Templates for Front-End Devs | Design.dev'. Description: free generators for AI coding agent config files, copy-paste UI templates, and front-end tools. Fetched 2026-10-30 (curl of live homepage; title + meta description read)",
+    "best_for_cosine": "Fast scaffold for demos (copy-paste UI templates per its site). Preston calls it generic in look, so demo-only. Speed tool for lowering ticket time on throwaway prospect demos, not a pivot from the real Three.js/WebGL/scroll-world Cosine work.",
+    "status": "demo-only"
+  },
+  {
+    "name": "MotionSites",
+    "url": "https://motionsites.ai",
+    "preston_says": "MotionSites (https://motionsites.ai) is dinged for DMCA problems; don't lift from it.",
+    "verified_on_site": "Title: 'AI Website Prompts & Design Inspiration | MotionSites'. Fetched 2026-10-30 (curl of live homepage; title + meta description read) DMCA claim not checked on site.",
+    "best_for_cosine": "Dinged for DMCA problems; don't lift from it.",
+    "status": "avoid"
+  },
+  {
+    "name": "Canvas UI",
+    "url": "https://canvasui.dev",
+    "preston_says": "Canvas UI (https://canvasui.dev), e.g. its InkObject component.",
+    "verified_on_site": "Title: 'Canvas UI: Creative Canvas, WebGL and WebGPU Component Library'. Description: open source library of html-in-canvas effects for React, Solid, Preact, Vue, Svelte and vanilla JS; every effect ships WebGL and WebGPU builds over live HTML. InkObject not confirmed in homepage HTML. Fetched 2026-10-30 (curl of live homepage; title + meta description read)",
+    "best_for_cosine": "Recommended source (e.g. InkObject). Per its site it is WebGL/WebGPU canvas effects, which sits alongside the real Three.js/WebGL Cosine work rather than replacing it.",
+    "status": "recommend"
+  },
+  {
+    "name": "Emil Kowalski skills",
+    "url": "https://github.com/emilkowalski/skills",
+    "preston_says": "Emil Kowalski's skills (https://github.com/emilkowalski/skills), motion and interaction craft.",
+    "verified_on_site": "GitHub repo title: 'emilkowalski/skills: Skills for Designers and Engineers.' Fetched 2026-10-30 (curl of live homepage; title + meta description read)",
+    "best_for_cosine": "Recommended for motion and interaction craft.",
+    "status": "recommend"
+  },
+  {
+    "name": "recent.design/skills",
+    "url": "https://recent.design/skills",
+    "preston_says": "Also shared for reference: https://recent.design/skills",
+    "verified_on_site": "Title: 'Design Agent Skills — Recent'. Description: 'The best design skills on the Internet.' Fetched 2026-10-30 (curl of live homepage; title + meta description read)",
+    "best_for_cosine": "Shared for reference.",
+    "status": "recommend"
+  },
+  {
+    "name": "Design Atlas (ressources.fof.tg)",
+    "url": "https://ressources.fof.tg/",
+    "preston_says": "Also shared for reference: ... https://ressources.fof.tg.",
+    "verified_on_site": "Fetched 2026-10-31 with curl (server-rendered HTML, incl. embedded page data; JS bundles not inspected). Seen: title 'Design Atlas — Ressources utiles pour les créateurs du web'; page lang=\"fr\"; a 'Soumettre une ressource' (submit a resource) button; category filters Articles, Icons, Livres, Outils, Subventions, Vidéos; embedded data with \"total\":40; listings mentioning shortcuts.design, Efecto, design systems, courses ('cours') and credits ('crédit'). No '49 styles', JSON specs, or 'section rhythm' text found. Not verified: that resources are community-submitted (only the submit button was seen).",
+    "best_for_cosine": "Shared for reference by Preston. Per the live site it is a French resource directory (about 40 entries across articles, icons, books, tools, grants, videos), so light use for icons and tools. Speed tool for lowering ticket time on throwaway prospect demos, not a pivot from the real Three.js/WebGL/scroll-world Cosine work.",
+    "status": "light use (icons and tools; Efecto worth a look)"
+  },
+  {
+    "name": "SceneAI (incl. prompt library)",
+    "url": "https://sceneai.art",
+    "preston_says": "SceneAI (https://sceneai.art) is a tactical tool for fast throwaway prospect demos (their name, colors, a real headline), cutting demo turnaround to about an hour. Demos are never the final build; the paid deliverable is the real Cosine build. / Also cover the SceneAI prompt library for hero sections and landing pages.",
+    "verified_on_site": "Title: 'SceneAI: The Best UI Prompt Library on the Internet'. Description: landing pages with AI-generated hero sections, animated backgrounds and gradients; copy, customize, launch. Fetched 2026-10-30 (curl of live homepage; title + meta description read)",
+    "best_for_cosine": "Tactical tool for fast throwaway prospect demos (their name, colors, a real headline), about an hour turnaround; prompt library for hero sections and landing pages. Demos are never the final build; the paid deliverable is the real Cosine build. Speed tool for lowering ticket time on throwaway prospect demos, not a pivot from the real Three.js/WebGL/scroll-world Cosine work.",
+    "status": "demo-only"
+  },
+  {
+    "name": "Storybook",
+    "url": "https://storybook.js.org",
+    "preston_says": "For new site builds, offer Storybook (npx storybook@latest init) for previewing components on their own ... Offer them, don't force them.",
+    "verified_on_site": "Title: 'Storybook: Frontend workshop for UI development'. Description: building UI components and pages in isolation; open source and free. Fetched 2026-10-30 (curl of live homepage; title + meta description read) (URL not in notes; official site).",
+    "best_for_cosine": "Offer on new site builds for previewing components on their own (npx storybook@latest init). Offer, don't force.",
+    "status": "offer-optional"
+  },
+  {
+    "name": "motionmaxxing",
+    "url": null,
+    "preston_says": "...and his motionmaxxing skill for launch or promo motion films. Offer them, don't force them.",
+    "verified_on_site": "not verified: his own skill; not found in /home/box/agent-data/workflows or anywhere on the box (find, 2026-10-30).",
+    "best_for_cosine": "Offer on new site builds for launch or promo motion films. Offer, don't force.",
+    "status": "offer-optional"
+  }
+]

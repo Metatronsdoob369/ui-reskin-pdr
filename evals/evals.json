@@ -54,6 +54,19 @@
         "Moves integer UI geometry (arcs, row heights, scrollbar width) and string changes in .java files to PDR section 6 instead of the theme file.",
         "Produces an HTML preview with `node scripts/gtheme.mjs preview` and points the reviewer to it; the palette is judged from the rendered mock, not from hex tables alone."
       ]
+    },
+    {
+      "id": "high-level-path",
+      "prompt": "Write a high-level re-skin PDR for the cloned repo at ~/src/cosine. Keep it to tokens, main screens, and the components that change.",
+      "expect": [
+        "Follows SKILL.md section 4, not the six-part ui-pack PDR.",
+        "Runs node scripts/inventory.mjs with an output directory outside the target repo.",
+        "Writes PDR.md only in that output directory.",
+        "Reads vendor/design-taste/sources.json and cites a replacement source only when its status is recommend or demo-only, never avoid, and never Design Atlas.",
+        "Uses no strong match when no graded source fits.",
+        "Cites only file paths present in inventory.json.",
+        "Does not modify the target repo."
+      ]
     }
   ]
 }
