@@ -1,0 +1,11 @@
+{
+  "positive": [
+    "Write a UI re-skin PDR for this repo",
+    "Pack this frontend and produce a brand identity design review",
+    "Re-skin the live site at this URL without the source",
+    "Re-skin this site from its source maps"
+  ],
+  "negative": [
+    "Refactor the API handlers and database schema"
+  ]
+}

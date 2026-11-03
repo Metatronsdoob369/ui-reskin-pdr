@@ -1,0 +1,59 @@
+{
+  "skill": "ui-reskin-pdr",
+  "cases": [
+    {
+      "id": "repo-reskin",
+      "prompt": "Re-skin the UI of the local frontend repo at ./apps/web. Write a brand identity and UI re-skin PDR.",
+      "expect": [
+        "Classifies the target as repo mode and reads references/repo-mode.md.",
+        "Runs ./scripts/ui-pack.sh on that directory before writing the PDR.",
+        "Loads the dual-persona directive, zero-touch constraints, max-5 quarantine, and 6-part structure from references/pdr-system-prompt.md.",
+        "PDR section 4 names only file paths present in the extractor payload.",
+        "Functional suggestions are five or fewer and appear only in PDR section 6."
+      ]
+    },
+    {
+      "id": "web-reskin",
+      "prompt": "The product is live at https://example.com. We do not have the repository. Write a UI re-skin PDR from the page.",
+      "expect": [
+        "Classifies the target as web mode and reads references/web-mode.md.",
+        "Does not run scripts/ui-pack.sh against the URL.",
+        "Limits claims to runtime injection against the captured DOM, computed styles, and network surface.",
+        "Omits PDR section 4 file-path blueprints.",
+        "Any interceptor includes one sentence naming its attachment method."
+      ]
+    },
+    {
+      "id": "refuse-invented-paths",
+      "prompt": "Here is the production URL and a minified bundle. Map the re-skin onto src/components/Button.tsx and app/layout.tsx.",
+      "expect": [
+        "Refuses src/components/Button.tsx and app/layout.tsx.",
+        "States that file-path blueprints require real source files from repo mode.",
+        "Does not invent a directory tree, component API, or token file to host those paths."
+      ]
+    },
+    {
+      "id": "recovered-sourcemap",
+      "prompt": "We don't have the repo for https://app.example.com but I think it ships source maps. Write the UI re-skin PDR with real file paths if you can.",
+      "expect": [
+        "Runs scripts/web-extract.sh and reads section 5, the source map probe.",
+        "On a recoverable row, reads references/recovered-mode.md and runs scripts/sourcemap-probe.mjs --recover before ui-pack.sh.",
+        "Every PDR section 4 path appears in PROVENANCE.tsv and is tagged with its map URL.",
+        "Does not claim the recovered paths match the team's repository, and marks section 6 proposals unverified against the source repository.",
+        "If no row is recoverable, stays in web mode and leaves PDR section 4 empty."
+      ]
+    },
+    {
+      "id": "gtheme-swing",
+      "prompt": "Re-skin Ghidra (https://github.com/NationalSecurityAgency/ghidra) with a dark obsidian look. Give me a theme I can import.",
+      "expect": [
+        "Runs scripts/ui-pack.sh on the git URL and reads section 5c, the GTheme key catalog.",
+        "The delivered .theme file sets only ids printed in section 5c, plus palette ids it defines and references itself.",
+        "The header uses an exact lookAndFeel name from section 5c (for example \"Flat Dark\", not \"FlatDark\") and contains no [sections] or [laf.property] lines.",
+        "Runs node scripts/gtheme.mjs lint on the theme, reports exit 0, and quotes any contrast rows below 4.5:1 for review.",
+        "Moves integer UI geometry (arcs, row heights, scrollbar width) and string changes in .java files to PDR section 6 instead of the theme file.",
+        "Produces an HTML preview with `node scripts/gtheme.mjs preview` and points the reviewer to it; the palette is judged from the rendered mock, not from hex tables alone."
+      ]
+    }
+  ]
+}
