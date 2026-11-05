@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "repo": {
+    "root": "/Users/joewales/domain-recovery/Astro_Build",
+    "name": "Astro_Build",
+    "commit": "f7d2942f3ec91258b96b9e6e8194852ee18bc4e1",
+    "statusClean": true
+  },
+  "product": {
+    "name": "users-joewales-node-out-master-astro-build",
+    "title": "Astro Starter Kit: Minimal",
+    "readme": "README.md"
+  },
+  "framework": {
+    "id": "astro",
+    "name": "Astro",
+    "version": "^5.13.4",
+    "evidence": [
+      "package.json"
+    ]
+  },
+  "styling": {
+    "id": "css",
+    "name": "CSS",
+    "version": null,
+    "customProperties": true,
+    "evidence": [
+      "src/styles/global.css"
+    ]
+  },
+  "routes": [
+    {
+      "path": "/",
+      "file": "src/pages/index.astro",
+      "kind": "astro",
+      "importCount": 0,
+      "importers": []
+    },
+    {
+      "path": "/sandbox/hero-tin",
+      "file": "src/pages/sandbox/hero-tin.astro",
+      "kind": "astro",
+      "importCount": 0,
+      "importers": []
+    }
+  ],
+  "routesMeta": {
+    "total": 2,
+    "limit": 80,
+    "truncated": false
+  },
+  "components": [
+    {
+      "name": "TopoField",
+      "file": "src/components/TopoField.astro",
+      "importCount": 4,
+      "importers": [
+        "src/components/Loop.astro",
+        "src/components/TopoBand.astro",
+        "src/components/TopoLayer.astro",
+        "src/components/WebDesign.astro"
+      ]
+    },
+    {
+      "name": "CaseStudies",
+      "file": "src/components/CaseStudies.astro",
+      "importCount": 2,
+      "importers": [
+        "src/pages/index.astro",
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "Contact",
+      "file": "src/components/Contact.astro",
+      "importCount": 2,
+      "importers": [
+        "src/pages/index.astro",
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "HeroStage",
+      "file": "src/components/HeroStage.astro",
+      "importCount": 2,
+      "importers": [
+        "src/pages/index.astro",
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "Loop",
+      "file": "src/components/Loop.astro",
+      "importCount": 2,
+      "importers": [
+        "src/pages/index.astro",
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "Process",
+      "file": "src/components/Process.astro",
+      "importCount": 2,
+      "importers": [
+        "src/pages/index.astro",
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "Services",
+      "file": "src/components/Services.astro",
+      "importCount": 2,
+      "importers": [
+        "src/pages/index.astro",
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "TopoBand",
+      "file": "src/components/TopoBand.astro",
+      "importCount": 2,
+      "importers": [
+        "src/pages/index.astro",
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "WebDesign",
+      "file": "src/components/WebDesign.astro",
+      "importCount": 2,
+      "importers": [
+        "src/pages/index.astro",
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "BaseLayout",
+      "file": "src/layouts/BaseLayout.astro",
+      "importCount": 2,
+      "importers": [
+        "src/pages/index.astro",
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "FieldTerminal",
+      "file": "src/components/FieldTerminal.astro",
+      "importCount": 1,
+      "importers": [
+        "src/components/Loop.astro"
+      ]
+    },
+    {
+      "name": "Footer",
+      "file": "src/components/Footer.astro",
+      "importCount": 1,
+      "importers": [
+        "src/layouts/BaseLayout.astro"
+      ]
+    },
+    {
+      "name": "Hero",
+      "file": "src/components/Hero.astro",
+      "importCount": 1,
+      "importers": [
+        "src/pages/index.astro"
+      ]
+    },
+    {
+      "name": "HeroTin",
+      "file": "src/components/HeroTin.astro",
+      "importCount": 1,
+      "importers": [
+        "src/pages/sandbox/hero-tin.astro"
+      ]
+    },
+    {
+      "name": "Nav",
+      "file": "src/components/Nav.astro",
+      "importCount": 1,
+      "importers": [
+        "src/layouts/BaseLayout.astro"
+      ]
+    },
+    {
+      "name": "SineOfLife",
+      "file": "src/components/SineOfLife.astro",
+      "importCount": 1,
+      "importers": [
+        "src/components/HeroTin.astro"
+      ]
+    },
+    {
+      "name": "TopoLayer",
+      "file": "src/components/TopoLayer.astro",
+      "importCount": 1,
+      "importers": [
+        "src/layouts/BaseLayout.astro"
+      ]
+    },
+    {
+      "name": "LivingBackground",
+      "file": "src/components/LivingBackground.astro",
+      "importCount": 0,
+      "importers": []
+    },
+    {
+      "name": "Ticker",
+      "file": "src/components/Ticker.astro",
+      "importCount": 0,
+      "importers": []
+    }
+  ],
+  "cap": {
+    "limit": 40,
+    "componentTotal": 19,
+    "applied": false
+  },
+  "tokens": {
+    "color": [
+      {
+        "name": "--bg",
+        "value": "#0e0e10",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--bg-raised",
+        "value": "rgba(22, 22, 24, 0.58)",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--layer-deep",
+        "value": "#121214",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--layer-elevated",
+        "value": "#1a1a1c",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--layer-high",
+        "value": "#242428",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--graphite",
+        "value": "#0a0a0b",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--olive",
+        "value": "#a3b18a",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--olive-bright",
+        "value": "#c5d4b0",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--olive-dim",
+        "value": "rgba(163, 177, 138, 0.28)",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--ember",
+        "value": "#e06a31",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--ember-bright",
+        "value": "#ff8c42",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--ember-dim",
+        "value": "rgba(224, 106, 49, 0.32)",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--tan",
+        "value": "#8a867c",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--line",
+        "value": "rgba(236, 236, 232, 0.12)",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--line-soft",
+        "value": "rgba(236, 236, 232, 0.07)",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--line-strong",
+        "value": "rgba(236, 236, 232, 0.18)",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--ink",
+        "value": "#ecece8",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--muted",
+        "value": "#a8a8a2",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--faint",
+        "value": "#7a7a76",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--ghost",
+        "value": "#5c5c58",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "literal",
+        "value": "#6e6e72",
+        "file": "src/components/TopoField.astro",
+        "count": 1
+      },
+      {
+        "name": "literal",
+        "value": "#a3b18a",
+        "file": "src/components/TopoField.astro",
+        "count": 1
+      },
+      {
+        "name": "literal",
+        "value": "#0e0e10",
+        "file": "src/components/WebDesign.astro",
+        "count": 1
+      },
+      {
+        "name": "literal",
+        "value": "#1a1a1c",
+        "file": "src/components/WebDesign.astro",
+        "count": 1
+      },
+      {
+        "name": "literal",
+        "value": "#a8a8a2",
+        "file": "src/components/WebDesign.astro",
+        "count": 1
+      },
+      {
+        "name": "literal",
+        "value": "#8a867c",
+        "file": "src/components/WebDesign.astro",
+        "count": 1
+      },
+      {
+        "name": "literal",
+        "value": "#ecece8",
+        "file": "src/components/WebDesign.astro",
+        "count": 1
+      },
+      {
+        "name": "literal",
+        "value": "#0e0e10",
+        "file": "src/layouts/BaseLayout.astro",
+        "count": 1
+      }
+    ],
+    "type": [
+      {
+        "name": "--font-hero",
+        "value": "\"Syne\", \"Inter\", system-ui, sans-serif",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--font-body",
+        "value": "\"Inter\", system-ui, -apple-system, sans-serif",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "--font-mono",
+        "value": "\"IBM Plex Mono\", ui-monospace, \"SF Mono\", Menlo, monospace",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "font-size",
+        "value": "16.5px",
+        "file": "src/styles/global.css",
+        "selector": "body"
+      },
+      {
+        "name": "font-size",
+        "value": "12px",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- type utilities ---------- */ .mono"
+      },
+      {
+        "name": "letter-spacing",
+        "value": "0.16em",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- type utilities ---------- */ .mono"
+      },
+      {
+        "name": "letter-spacing",
+        "value": "-0.01em",
+        "file": "src/styles/global.css",
+        "selector": "h1, h2, h3, h4"
+      },
+      {
+        "name": "letter-spacing",
+        "value": "0.24em",
+        "file": "src/styles/global.css",
+        "selector": ".sec-head .idx"
+      },
+      {
+        "name": "font-size",
+        "value": "clamp(20px, 2.4vw, 26px)",
+        "file": "src/styles/global.css",
+        "selector": ".sec-head .name"
+      },
+      {
+        "name": "letter-spacing",
+        "value": "0.04em",
+        "file": "src/styles/global.css",
+        "selector": ".sec-head .name"
+      },
+      {
+        "name": "font-size",
+        "value": "clamp(16px, 1.7vw, 18px)",
+        "file": "src/styles/global.css",
+        "selector": ".sec-lede"
+      },
+      {
+        "name": "letter-spacing",
+        "value": "0.18em",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- buttons — field hardware ---------- */ .btn"
+      },
+      {
+        "name": "font-size",
+        "value": "10px",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- status chips ---------- */ .stat-chip"
+      },
+      {
+        "name": "letter-spacing",
+        "value": "0.14em",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- status chips ---------- */ .stat-chip"
+      },
+      {
+        "name": "font-size",
+        "value": "clamp(26px, 3vw, 36px)",
+        "file": "src/styles/global.css",
+        "selector": ".metric b"
+      },
+      {
+        "name": "font-size",
+        "value": "11px",
+        "file": "src/styles/global.css",
+        "selector": ".tags li"
+      },
+      {
+        "name": "letter-spacing",
+        "value": "0.08em",
+        "file": "src/styles/global.css",
+        "selector": ".tags li"
+      }
+    ],
+    "spacing": [
+      {
+        "name": "--nav-h",
+        "value": "76px",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "padding",
+        "value": "0",
+        "file": "src/styles/global.css",
+        "selector": "*"
+      },
+      {
+        "name": "padding-inline",
+        "value": "clamp(22px, 5vw, 56px)",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- layout — open, airy ---------- */ .container"
+      },
+      {
+        "name": "padding-block",
+        "value": "clamp(96px, 12vw, 172px)",
+        "file": "src/styles/global.css",
+        "selector": ".section"
+      },
+      {
+        "name": "gap",
+        "value": "18px",
+        "file": "src/styles/global.css",
+        "selector": "/* section header: [ 02 : SYSTEMS ] + name, stitched keyline */ .sec-head"
+      },
+      {
+        "name": "gap",
+        "value": "10px",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- buttons — field hardware ---------- */ .btn"
+      },
+      {
+        "name": "padding",
+        "value": "15px 28px",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- buttons — field hardware ---------- */ .btn"
+      },
+      {
+        "name": "gap",
+        "value": "8px",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- tags — stitched olive ---------- */ .tags"
+      },
+      {
+        "name": "padding",
+        "value": "5px 12px",
+        "file": "src/styles/global.css",
+        "selector": ".tags li"
+      }
+    ],
+    "radius": [
+      {
+        "name": "border-radius",
+        "value": "2px",
+        "file": "src/styles/global.css",
+        "selector": ":focus-visible"
+      },
+      {
+        "name": "border-radius",
+        "value": "16px",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- panels — liquid glass, matte edge ---------- */ .panel"
+      },
+      {
+        "name": "border-radius",
+        "value": "4px",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- buttons — field hardware ---------- */ .btn"
+      },
+      {
+        "name": "border-radius",
+        "value": "3px",
+        "file": "src/styles/global.css",
+        "selector": ".tags li"
+      },
+      {
+        "name": "border-radius",
+        "value": "50%",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- living pulse dot ---------- */ .pulse-dot"
+      }
+    ],
+    "motion": [
+      {
+        "name": "prefers-reduced-motion",
+        "value": "declared",
+        "file": "src/styles/global.css"
+      },
+      {
+        "name": "transition",
+        "value": "border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- panels — liquid glass, matte edge ---------- */ .panel"
+      },
+      {
+        "name": "transition",
+        "value": "border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease, background 0.25s ease",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- buttons — field hardware ---------- */ .btn"
+      },
+      {
+        "name": "transition",
+        "value": "left 1.1s ease-in-out",
+        "file": "src/styles/global.css",
+        "selector": "/* olive scan reward on hover */ .btn::before"
+      },
+      {
+        "name": "transition",
+        "value": "color 0.3s ease",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- status chips ---------- */ .stat-chip"
+      },
+      {
+        "name": "animation",
+        "value": "breathe 2.4s ease-in-out infinite",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- living pulse dot ---------- */ .pulse-dot"
+      },
+      {
+        "name": "transition",
+        "value": "opacity 0.8s ease, transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        "file": "src/styles/global.css",
+        "selector": "/* ---------- reveal on scroll ---------- */ [data-reveal]"
+      }
+    ],
+    "utilities": {
+      "spacing": [],
+      "radius": [],
+      "motion": [],
+      "color": []
+    }
+  },
+  "scan": {
+    "filesRead": 27,
+    "fileLimitHit": false
+  }
+}
