@@ -1,0 +1,84 @@
+project:
+  name: ui-reskin-pdr
+  type: skill-and-scripts
+  language: javascript-node
+  status: active
+  purpose: >
+    Multi-purpose surface-understanding kit, not a single-client reskin tool
+    and not Cosine-only. Use it to (1) understand different systems
+    (cloned frontends, live sites, recovered bundles, Java/Swing/Ghidra),
+    (2) experiment with presentation-layer capabilities, and (3) produce
+    PDRs that can stand up license-allowing, revenue-generating repositories.
+    examples/cosine-site, examples/signal, and examples/ghidra are proofs
+    of range, not the product's identity.
+
+stats:
+  total_files: 29
+  core_entrypoint: SKILL.md
+  test_command: npm test
+
+architecture:
+  summary: >
+    Agent skill that authors a Preliminary Design Review of a presentation
+    surface. SKILL.md detects repo, web, or recovered mode. Scripts inventory
+    or pack the target and write output outside it. The skill does not rewrite
+    business logic, state, API contracts, or data flow.
+  key_modules:
+    SKILL.md: Agent entry. Detects repo / web / recovered target before writing.
+    scripts/inventory.mjs: Read-only high-level inventory of a local checkout; writes inventory.json outside the target.
+    scripts/check-pdr.mjs: Rejects a PDR written inside the target, invented paths, bad import counts, or disallowed sources.
+    scripts/ui-pack.sh: Six-part PDR pack from a local dir or git URL (shallow clone).
+    scripts/web-extract.sh: Live URL capture; Playwright 1.64.1 if resolvable, else curl.
+    scripts/sourcemap-probe.mjs: Rebuild embedded sources when a source map is recoverable.
+    scripts/gtheme.mjs: Catalog / lint Java Swing GTheme files (Ghidra-style).
+    scripts/gtheme-preview.mjs: HTML mock of a GTheme (stock vs themed).
+    references/pdr-system-prompt.md: Six-part PDR definition used by ui-pack.sh.
+    references/repo-mode.md: Repo-mode rules; companion repos like ghidra-data and ghidra-extensions are out of scope.
+    references/web-mode.md: Live-URL rules; no invented file paths.
+    references/recovered-mode.md: Sourcemap / REA handoff and provenance rules.
+    vendor/design-taste/: Taste rules and sources.json (recommend / demo-only / avoid).
+    examples/cosine-site/: Worked high-level PDR for the Cosine Astro site.
+    examples/signal/: Worked high-level PDR for the Signal Next.js app.
+    examples/ghidra/: Worked GTheme + six-part PDR against Ghidra.
+
+capabilities_now:
+  - High-level re-skin of a local checkout: inventory.mjs then PDR.md (token table, main screens, swap list) verified by check-pdr.mjs. Proven on Cosine (Astro) and Signal (Next.js); the path is generic.
+  - Six-part brand PDR via ui-pack.sh, including Java/Swing GTheme (section 5c) with lint and preview.
+  - Live-site understanding via web-extract.sh (DOM, computed styles, network). Web mode leaves PDR section 4 empty unless real source files were obtained.
+  - Recovered mode: sourcemap-probe --recover, then pack, tagging paths with provenance. REA (reverse-engineer-anything) handoff for Electron / app bundles; REA source recovery needs Linux x64.
+  - Ghidra / Swing theme work: catalog, lint (WCAG contrast), preview. Worked example examples/ghidra/obsidian-overwatch.theme (plus obsidian-overwatch-pdr.md and obsidian-overwatch-preview.html).
+
+not_this_repo:
+  - Does not apply the reskin or rewrite the target.
+  - Does not generate visual After screens (Stitch lives in sibling ~/Projects/stitch-sdk; do not install it here).
+  - Is not a website builder, crawler, or deploy tool.
+  - Does not nest vendor SDKs.
+
+critical_decisions:
+  - 2026-11-02: Skill created with repo, web, and recovered modes; Playwright-backed web-extract; REA handoff; GTheme support.
+  - 2026-11-03: High-level inventory path added (PR #1). Worked examples: Cosine Astro and Signal Next.js. Ghidra theme example expanded (obsidian-overwatch).
+  - 2026-11-05: PR #1 merged to main (286ba532) — "feat: high-level re-skin inventory and example PDRs".
+  - 2026-11-08: Stitch SDK kept as sibling ~/Projects/stitch-sdk, not inside this repo.
+  - 2026-11-08: Purpose made explicit — multi-system understanding, capability experiments, and license-allowing revenue repos; Cosine is not the only use.
+
+known_gotchas:
+  - Never create, edit, or commit files inside the target repo. inventory.mjs exits 2 if output-dir is inside the target.
+  - High-level path (SKILL.md section 4) is not for the six-part PDR, a live URL, or a GTheme repo.
+  - Swap sources must be status recommend or demo-only in sources.json; never Design Atlas, avoid, or offer-optional. Otherwise write "no strong match".
+  - Cite a path only when it appears in inventory.json (or was really extracted). Import counts are direct importers; tests do not count.
+  - Web mode must not invent file paths.
+  - Do not install @google/stitch-sdk or add API keys in this repo.
+  - This GitHub repo currently has no LICENSE file; do not invent one. Downstream repos stood up from a PDR should use a license that allows revenue generation.
+  - Playwright is pinned at 1.64.1 in package.json for web-extract.sh.
+
+important_files:
+  - path: SKILL.md
+    role: Start here after memory.yaml; mode detection and the two PDR paths.
+  - path: scripts/inventory.mjs
+    role: Read-only high-level inventory.
+  - path: scripts/check-pdr.mjs
+    role: Acceptance check for high-level PDRs.
+  - path: scripts/ui-pack.sh
+    role: Six-part pack entry.
+  - path: vendor/design-taste/sources.json
+    role: Allowed vs banned visual sources.
