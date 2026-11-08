@@ -39,14 +39,14 @@ architecture:
     vendor/design-taste/: Taste rules and sources.json (recommend / demo-only / avoid).
     examples/cosine-site/: Worked high-level PDR for the Cosine Astro site.
     examples/signal/: Worked high-level PDR for the Signal Next.js app.
-    examples/ghidra/: Worked GTheme + six-part PDR against Ghidra.
+    examples/ghidra/: Pipeline fixture (obsidian-overwatch.theme, -pdr.md, -preview.html) that proves catalog/lint/preview against a Ghidra checkout. Not a visual target or good theme; must not be copied as taste.
 
 capabilities_now:
   - High-level re-skin of a local checkout: inventory.mjs then PDR.md (token table, main screens, swap list) verified by check-pdr.mjs. Proven on Cosine (Astro) and Signal (Next.js); the path is generic.
   - Six-part brand PDR via ui-pack.sh, including Java/Swing GTheme (section 5c) with lint and preview.
   - Live-site understanding via web-extract.sh (DOM, computed styles, network). Web mode leaves PDR section 4 empty unless real source files were obtained.
   - Recovered mode: sourcemap-probe --recover, then pack, tagging paths with provenance. REA (reverse-engineer-anything) handoff for Electron / app bundles; REA source recovery needs Linux x64.
-  - Ghidra / Swing theme work: catalog, lint (WCAG contrast), preview. Worked example examples/ghidra/obsidian-overwatch.theme (plus obsidian-overwatch-pdr.md and obsidian-overwatch-preview.html).
+  - Ghidra / Swing theme work: catalog, lint (WCAG contrast), preview. Files under examples/ghidra/ (obsidian-overwatch.theme, -pdr.md, -preview.html) are a pipeline fixture that proves catalog/lint/preview runs against a Ghidra checkout. They are not a good theme and must not be copied as taste.
 
 not_this_repo:
   - Does not apply the reskin or rewrite the target.
@@ -69,6 +69,7 @@ known_gotchas:
   - Web mode must not invent file paths.
   - Do not install @google/stitch-sdk or add API keys in this repo.
   - This GitHub repo currently has no LICENSE file; do not invent one. Downstream repos stood up from a PDR should use a license that allows revenue generation.
+  - Do not copy or praise examples/ghidra/obsidian-overwatch.theme as the look to aim for. Preston judged it lazy (only slightly brightened stock colors). Design a better theme from the catalog if asked to reskin Ghidra.
   - Playwright is pinned at 1.64.1 in package.json for web-extract.sh.
 
 important_files:

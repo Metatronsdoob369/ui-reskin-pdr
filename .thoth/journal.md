@@ -8,6 +8,10 @@ Context: agents could read `examples/cosine-site` first and treat this as a Cosi
 
 Context: visual After screens may later come from `@google/stitch-sdk`. Decision: keep that package at `~/Projects/stitch-sdk`, not in this skill’s `package.json` / lockfile / `node_modules`. Reason: shared install and keys would make w5 agents treat Stitch as part of the PDR skill.
 
+## 2026-11-08 — obsidian-overwatch is a pipeline fixture, not a quality bar
+
+Context: the first manifest cited obsidian-overwatch as the worked Ghidra example in a way that read as endorsement. Decision: keep the files (they prove the pipeline) but state plainly they are not a good or accurate theme. Outcome: agents must not treat that theme as the quality bar.
+
 ## 2026-11-05 — High-level inventory merged
 
 PR #1 (`286ba532`). Inventory is read-only and writes outside the target; `check-pdr.mjs` enforces that. Cosine and Signal are worked examples of two different stacks (Astro vs Next.js).
