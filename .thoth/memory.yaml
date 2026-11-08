@@ -9,8 +9,8 @@ project:
     (cloned frontends, live sites, recovered bundles, Java/Swing/Ghidra),
     (2) experiment with presentation-layer capabilities, and (3) produce
     PDRs that can stand up license-allowing, revenue-generating repositories.
-    examples/cosine-site, examples/signal, and examples/ghidra are proofs
-    of range, not the product's identity.
+    examples/cosine-site and examples/signal are proofs of range, not the
+    product's identity. examples/ghidra is a temporary test, not a showcase.
 
 stats:
   total_files: 29
@@ -39,14 +39,14 @@ architecture:
     vendor/design-taste/: Taste rules and sources.json (recommend / demo-only / avoid).
     examples/cosine-site/: Worked high-level PDR for the Cosine Astro site.
     examples/signal/: Worked high-level PDR for the Signal Next.js app.
-    examples/ghidra/: Pipeline fixture (obsidian-overwatch.theme, -pdr.md, -preview.html) that proves catalog/lint/preview against a Ghidra checkout. Not a visual target or good theme; must not be copied as taste.
+    examples/ghidra/: Temporary test written while waiting for other work to land (obsidian-overwatch.theme, -pdr.md, -preview.html). It accidentally became treated as a real example. The HTML preview is the useful demo, showing two identical (stock vs themed) color palettes. Not a visual target or good theme.
 
 capabilities_now:
   - High-level re-skin of a local checkout: inventory.mjs then PDR.md (token table, main screens, swap list) verified by check-pdr.mjs. Proven on Cosine (Astro) and Signal (Next.js); the path is generic.
   - Six-part brand PDR via ui-pack.sh, including Java/Swing GTheme (section 5c) with lint and preview.
   - Live-site understanding via web-extract.sh (DOM, computed styles, network). Web mode leaves PDR section 4 empty unless real source files were obtained.
   - Recovered mode: sourcemap-probe --recover, then pack, tagging paths with provenance. REA (reverse-engineer-anything) handoff for Electron / app bundles; REA source recovery needs Linux x64.
-  - Ghidra / Swing theme work: catalog, lint (WCAG contrast), preview. Files under examples/ghidra/ (obsidian-overwatch.theme, -pdr.md, -preview.html) are a pipeline fixture that proves catalog/lint/preview runs against a Ghidra checkout. They are not a good theme and must not be copied as taste.
+  - GTheme catalog, lint, and HTML preview tooling exists (presentation theming of Ghidra-the-app), kept distinct from Ghidra-the-engine via REA. The preview HTML (stock vs themed palettes) is the useful demonstration of that tooling. The obsidian-overwatch files under examples/ghidra/ were a temporary test, not a capability showcase. Intended Ghidra analysis work is through REA, not this standalone theme fixture. The Ghidra-via-REA integration has not landed. This skill does not launch Ghidra or analyzeHeadless.
 
 not_this_repo:
   - Does not apply the reskin or rewrite the target.
@@ -69,7 +69,7 @@ known_gotchas:
   - Web mode must not invent file paths.
   - Do not install @google/stitch-sdk or add API keys in this repo.
   - This GitHub repo currently has no LICENSE file; do not invent one. Downstream repos stood up from a PDR should use a license that allows revenue generation.
-  - Do not copy or praise examples/ghidra/obsidian-overwatch.theme as the look to aim for. Preston judged it lazy (only slightly brightened stock colors). Design a better theme from the catalog if asked to reskin Ghidra.
+  - Do not elevate examples/ghidra/obsidian-overwatch into a product, quality bar, or the Ghidra path. It was a waiting-room test. Ghidra is meant to be used in conjunction with REA. Do not copy or praise that theme (lazy; only slightly brightened stock colors). The HTML preview is enough to show the two palettes.
   - Playwright is pinned at 1.64.1 in package.json for web-extract.sh.
 
 important_files:

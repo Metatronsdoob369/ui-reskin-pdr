@@ -12,6 +12,10 @@ Context: visual After screens may later come from `@google/stitch-sdk`. Decision
 
 Context: the first manifest cited obsidian-overwatch as the worked Ghidra example in a way that read as endorsement. Decision: keep the files (they prove the pipeline) but state plainly they are not a good or accurate theme. Outcome: agents must not treat that theme as the quality bar.
 
+## 2026-11-08 — obsidian-overwatch was a temporary test, not a Ghidra showcase
+
+Context: the theme files were a temporary test while waiting for other work; they accidentally became treated as a Ghidra showcase. Decision: keep the files (the HTML preview is enough to show two identical palettes) but state that Ghidra is meant to be used in conjunction with REA, not as a standalone theme example. Outcome: agents must not treat obsidian-overwatch as a product or the Ghidra capability.
+
 ## 2026-11-05 — High-level inventory merged
 
 PR #1 (`286ba532`). Inventory is read-only and writes outside the target; `check-pdr.mjs` enforces that. Cosine and Signal are worked examples of two different stacks (Astro vs Next.js).
