@@ -44,8 +44,6 @@ Sections 4 to 6 look for web files, so a Swing app shows little there. When sect
 - Render the theme with `node scripts/gtheme.mjs preview <repo-dir> <file.theme> <out.html>` and attach the HTML to the PDR. It draws the listing, decompiler, function graph, docking chrome, terminal and help page from the real ids, shows stock and themed side by side, and lists the ids the mock shows that the theme leaves at stock. Review the palette from this page, not from hex tables.
 - Companion repos that ship only data or plugins, such as Ghidra's `ghidra-data` (FunctionID `.fidb` databases, a debugger `.tlb`, the GhidraDev Eclipse plugin) and `ghidra-extensions` (Python debugger glue and SARIF handlers with no Swing code), have no presentation surface. Do not pack them or cite them in the PDR. Note them only in PDR section 1 as out of scope.
 
-`examples/ghidra/obsidian-overwatch.theme` is a worked example that lints clean against Ghidra `251f360`.
-
 ## Allowed claims
 
 File-path component blueprints and token injection points are allowed when the path appears in this payload. PDR section 4 maps those paths to token changes and does not change props or logic. Do not invent a path the extractor did not print.
