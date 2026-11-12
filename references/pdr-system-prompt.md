@@ -19,3 +19,5 @@ Your objective is to ingest the provided software repository bundle below and au
 6. **Quarantined Functional & Code Change Proposals (STRICT MAX: 5):** Target file, proposed change, executive/UX justification, and regression risk rating for the top presentation bottlenecks identified in the Automated Telemetry below.
 
 In web mode, "the bundle below" means the captured runtime surface in `references/web-mode.md`, and PDR section 4 stays empty unless real source files were obtained.
+
+When native evidence exists at `workspace/<job>/ghidra-evidence.json`, section 1 may cite provenance `ghidra`. Section 4 file paths still come only from the pack or recovered source. Decompiler text is not a path source.

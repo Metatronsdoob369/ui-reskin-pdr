@@ -12,6 +12,10 @@ Context: visual After screens may later come from `@google/stitch-sdk`. Decision
 
 Ghidra test theme removed 2026-11-12; Ghidra's role is analysis through REA (ghidra-via-rea).
 
+## 2026-11-12 — Ghidra analysis goes through REA
+
+Context: the removed test theme left Ghidra's role as analysis, with no path written down. Decision: document Ghidra-the-engine as a late REA provider (`provider_id: ghidra`), and add a thin CLI wrapper that writes `workspace/<job>/ghidra-evidence.json` and exits non-zero when that provider is missing. GTheme stays the Swing theming path. PDR section 1 may cite provenance `ghidra`; section 4 paths stay on the pack or recovered source. Live proof waits for a binary Preston names. Alternatives rejected: vendoring Ghidra, calling its headless launcher from this skill, or treating decompiler text as section 4 paths.
+
 ## 2026-11-05 — High-level inventory merged
 
 PR #1 (`286ba532`). Inventory is read-only and writes outside the target; `check-pdr.mjs` enforces that. Cosine and Signal are worked examples of two different stacks (Astro vs Next.js).

@@ -25,3 +25,5 @@
 ## 2026-11-12
 
 - Removed the Ghidra test theme fixture under `examples/ghidra/`. Ghidra test theme removed 2026-11-12; Ghidra's role is analysis through REA (ghidra-via-rea). The GTheme tools (`scripts/gtheme.mjs`, `scripts/gtheme-preview.mjs`, `ui-pack.sh` section 5c) and the `gtheme-swing` eval stay.
+- Ghidra-via-REA path. Repo mode packs first; Ghidra is optional and late, and only for a native the pack cannot see. Web and recovered mode run `web-extract`, sourcemap recover, and the REA JavaScript route before Ghidra on remaining natives. PDR is last. Provenance `ghidra` is allowed in PDR section 1. Section 4 paths still come from the pack or `PROVENANCE.tsv`.
+- `scripts/ghidra-via-rea.mjs` calls `rea doctor` and `rea analyze` with `--provider ghidra --format json` (or projects an MCP `--from-json` result). It writes `workspace/<job>/ghidra-evidence.json`, which is gitignored, and exits non-zero when the ghidra provider is missing. It does not vendor Ghidra and does not call Ghidra's headless launcher. Cold start stays minute-scale (default deadline 330000 ms). Worked citation: `examples/ghidra-via-rea/NOTE.md`. Live proof on a named binary is still open.

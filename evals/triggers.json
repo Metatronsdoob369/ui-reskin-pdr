@@ -4,7 +4,8 @@
     "Pack this frontend and produce a brand identity design review",
     "Re-skin the live site at this URL without the source",
     "Re-skin this site from its source maps",
-    "Write a high-level re-skin PDR for this cloned repo"
+    "Write a high-level re-skin PDR for this cloned repo",
+    "Inspect the native helper with Ghidra through REA and cite it in the PDR"
   ],
   "negative": [
     "Refactor the API handlers and database schema"
