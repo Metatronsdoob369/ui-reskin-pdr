@@ -14,12 +14,14 @@
 - `ui-pack.sh` accepts a git URL. It shallow-clones to a temp dir (no credential prompt, no LFS, symlinks as plain files), records URL, ref, and commit in the payload header, and removes the clone on exit. `UI_PACK_REF` selects a branch or tag.
 - Recovered mode: `web-extract.sh` section 5 probes every loaded script for a source map. `scripts/sourcemap-probe.mjs --recover` rebuilds embedded sources (no `node_modules`, path-traversal guarded) with `PROVENANCE.tsv`. `references/recovered-mode.md` covers the reverse-engineering handoff for app bundles and the provenance rules for PDR sections 1, 4, and 6. New eval `recovered-sourcemap`.
 - REA handoff now names the installed `reverse-engineer-anything` skill and its `javascript-applications.md` reference (the old `reverse-engineering` / `js-electron-wasm.md` pointers did not exist). Documents the CLI fallback, ASAR extraction with `@electron/asar`, and that REA source recovery is deminified code that needs Linux x64.
-- Java/Swing GTheme support. `scripts/gtheme.mjs catalog` lists every settable id from `*.theme.properties` with defaults and the accepted `lookAndFeel` names; `ui-pack.sh` prints it as section 5c. `gtheme.mjs lint` mirrors Ghidra's theme reader (header, prefixes, sections, duplicates, references, font syntax), flags ids that nothing reads, and checks WCAG contrast for every fg/bg pair the theme changes. Section 2E counts hardcoded AWT colors, section 8 detects FlatLaf, and section 7 caps at 600 asset paths. Worked example `examples/ghidra/obsidian-overwatch.theme`; new eval `gtheme-swing`.
+- Java/Swing GTheme support. `scripts/gtheme.mjs catalog` lists every settable id from `*.theme.properties` with defaults and the accepted `lookAndFeel` names; `ui-pack.sh` prints it as section 5c. `gtheme.mjs lint` mirrors Ghidra's theme reader (header, prefixes, sections, duplicates, references, font syntax), flags ids that nothing reads, and checks WCAG contrast for every fg/bg pair the theme changes. Section 2E counts hardcoded AWT colors, section 8 detects FlatLaf, and section 7 caps at 600 asset paths. New eval `gtheme-swing`.
 
 ## 2026-11-03
 
 - `ui-pack.sh` section 2E ranks only non-test Java files, and section 8 reports total and non-test hit counts.
-- `examples/ghidra/obsidian-overwatch-pdr.md`: the full six-section PDR, written from a full clone of Ghidra `251f3603`.
-- `examples/ghidra/obsidian-overwatch.theme` now covers the terminal and JavaHelp heading ids (117 ids, lint clean). It also documents that `color.fg.help.selector.th` recolors the header background.
 - `references/repo-mode.md`: companion data or plugin repos (`ghidra-data`, `ghidra-extensions`) are out of scope.
 - `gtheme.mjs preview` (`scripts/gtheme-preview.mjs`) renders a theme as an HTML mock of the Ghidra listing, decompiler, function graph, docking chrome, terminal and help page, stock beside themed, with every color resolved from its real id. Runtime `system.color.*` values are labelled assumptions. The page also lists ids the mock shows that the theme leaves at stock.
+
+## 2026-11-12
+
+- Removed the Ghidra test theme fixture under `examples/ghidra/`. Ghidra test theme removed 2026-11-12; Ghidra's role is analysis through REA (ghidra-via-rea). The GTheme tools (`scripts/gtheme.mjs`, `scripts/gtheme-preview.mjs`, `ui-pack.sh` section 5c) and the `gtheme-swing` eval stay.

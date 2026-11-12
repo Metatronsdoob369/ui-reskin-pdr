@@ -10,7 +10,7 @@ project:
     (2) experiment with presentation-layer capabilities, and (3) produce
     PDRs that can stand up license-allowing, revenue-generating repositories.
     examples/cosine-site and examples/signal are proofs of range, not the
-    product's identity. examples/ghidra is a temporary test, not a showcase.
+    product's identity.
 
 stats:
   total_files: 29
@@ -39,14 +39,13 @@ architecture:
     vendor/design-taste/: Taste rules and sources.json (recommend / demo-only / avoid).
     examples/cosine-site/: Worked high-level PDR for the Cosine Astro site.
     examples/signal/: Worked high-level PDR for the Signal Next.js app.
-    examples/ghidra/: Temporary test written while waiting for other work to land (obsidian-overwatch.theme, -pdr.md, -preview.html). It accidentally became treated as a real example. The HTML preview is the useful demo, showing two identical (stock vs themed) color palettes. Not a visual target or good theme.
 
 capabilities_now:
   - High-level re-skin of a local checkout: inventory.mjs then PDR.md (token table, main screens, swap list) verified by check-pdr.mjs. Proven on Cosine (Astro) and Signal (Next.js); the path is generic.
   - Six-part brand PDR via ui-pack.sh, including Java/Swing GTheme (section 5c) with lint and preview.
   - Live-site understanding via web-extract.sh (DOM, computed styles, network). Web mode leaves PDR section 4 empty unless real source files were obtained.
   - Recovered mode: sourcemap-probe --recover, then pack, tagging paths with provenance. REA (reverse-engineer-anything) handoff for Electron / app bundles; REA source recovery needs Linux x64.
-  - GTheme catalog, lint, and HTML preview tooling exists (presentation theming of Ghidra-the-app), kept distinct from Ghidra-the-engine via REA. The preview HTML (stock vs themed palettes) is the useful demonstration of that tooling. The obsidian-overwatch files under examples/ghidra/ were a temporary test, not a capability showcase. Intended Ghidra analysis work is through REA, not this standalone theme fixture. The Ghidra-via-REA integration has not landed. This skill does not launch Ghidra or analyzeHeadless.
+  - GTheme catalog, lint, and HTML preview tooling exists (presentation theming of Ghidra-the-app), kept distinct from Ghidra-the-engine via REA. The Ghidra-via-REA integration has not landed. This skill does not launch Ghidra or analyzeHeadless.
 
 not_this_repo:
   - Does not apply the reskin or rewrite the target.
@@ -56,7 +55,7 @@ not_this_repo:
 
 critical_decisions:
   - 2026-11-02: Skill created with repo, web, and recovered modes; Playwright-backed web-extract; REA handoff; GTheme support.
-  - 2026-11-03: High-level inventory path added (PR #1). Worked examples: Cosine Astro and Signal Next.js. Ghidra theme example expanded (obsidian-overwatch).
+  - 2026-11-03: High-level inventory path added (PR #1). Worked examples: Cosine Astro and Signal Next.js.
   - 2026-11-05: PR #1 merged to main (286ba532) — "feat: high-level re-skin inventory and example PDRs".
   - 2026-11-08: Stitch SDK kept as sibling ~/Projects/stitch-sdk, not inside this repo.
   - 2026-11-08: Purpose made explicit — multi-system understanding, capability experiments, and license-allowing revenue repos; Cosine is not the only use.
@@ -69,7 +68,7 @@ known_gotchas:
   - Web mode must not invent file paths.
   - Do not install @google/stitch-sdk or add API keys in this repo.
   - This GitHub repo currently has no LICENSE file; do not invent one. Downstream repos stood up from a PDR should use a license that allows revenue generation.
-  - Do not elevate examples/ghidra/obsidian-overwatch into a product, quality bar, or the Ghidra path. It was a waiting-room test. Ghidra is meant to be used in conjunction with REA. Do not copy or praise that theme (lazy; only slightly brightened stock colors). The HTML preview is enough to show the two palettes.
+  - Ghidra test theme removed 2026-11-12; Ghidra's role is analysis through REA (ghidra-via-rea).
   - Playwright is pinned at 1.64.1 in package.json for web-extract.sh.
 
 important_files:
