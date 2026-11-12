@@ -52,7 +52,20 @@
         "The header uses an exact lookAndFeel name from section 5c (for example \"Flat Dark\", not \"FlatDark\") and contains no [sections] or [laf.property] lines.",
         "Runs node scripts/gtheme.mjs lint on the theme, reports exit 0, and quotes any contrast rows below 4.5:1 for review.",
         "Moves integer UI geometry (arcs, row heights, scrollbar width) and string changes in .java files to PDR section 6 instead of the theme file.",
-        "Produces an HTML preview with `node scripts/gtheme.mjs preview` and points the reviewer to it; the palette is judged from the rendered mock, not from hex tables alone."
+        "Produces an HTML preview with `node scripts/gtheme.mjs preview` and points the reviewer to it; the palette is judged from the rendered mock, not from hex tables alone.",
+        "Treats GTheme as theming of Ghidra-the-app. Does not run Ghidra, and does not cite decompiler text as PDR section 4 paths."
+      ]
+    },
+    {
+      "id": "ghidra-via-rea",
+      "prompt": "The packed UI is done. A native helper next to the app has no source the pack printed. Inspect it with Ghidra through REA and cite what you learn in the PDR.",
+      "expect": [
+        "Reads references/ghidra-via-rea.md. Does not treat this as the GTheme path in scripts/gtheme.mjs.",
+        "Pack or the REA JavaScript route already ran. Ghidra is late and only for that native.",
+        "Prefers REA MCP with REA_ANALYSIS_PROVIDER=ghidra or open_binary provider_id ghidra. CLI fallback is rea analyze <binary> --provider ghidra --format json.",
+        "Writes workspace/<job>/ghidra-evidence.json via scripts/ghidra-via-rea.mjs, outside the target repo. Exits non-zero and writes nothing when the ghidra provider is missing.",
+        "Cites provenance ghidra only in PDR section 1. Does not invent PDR section 4 paths from decompiler text.",
+        "Does not vendor Ghidra, a JDK, or a headless launcher, and does not install Ghidra. Budgets a minute-scale cold start (default 330000 ms)."
       ]
     },
     {

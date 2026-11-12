@@ -13,7 +13,7 @@ project:
     product's identity.
 
 stats:
-  total_files: 29
+  total_files: 36
   core_entrypoint: SKILL.md
   test_command: npm test
 
@@ -30,22 +30,26 @@ architecture:
     scripts/ui-pack.sh: Six-part PDR pack from a local dir or git URL (shallow clone).
     scripts/web-extract.sh: Live URL capture; Playwright 1.64.1 if resolvable, else curl.
     scripts/sourcemap-probe.mjs: Rebuild embedded sources when a source map is recoverable.
-    scripts/gtheme.mjs: Catalog / lint Java Swing GTheme files (Ghidra-style).
+    scripts/gtheme.mjs: Catalog / lint Java Swing GTheme files (Ghidra-the-app theming, not analysis).
     scripts/gtheme-preview.mjs: HTML mock of a GTheme (stock vs themed).
-    references/pdr-system-prompt.md: Six-part PDR definition used by ui-pack.sh.
+    scripts/ghidra-via-rea.mjs: REA CLI wrapper. Writes workspace/<job>/ghidra-evidence.json. Exits non-zero if the ghidra provider is missing. Does not launch Ghidra.
+    references/ghidra-via-rea.md: When and how to call Ghidra through REA. Cold start is minute-scale (330000 ms default).
+    references/pdr-system-prompt.md: Six-part PDR definition used by ui-pack.sh. Provenance ghidra is section 1 only.
     references/repo-mode.md: Repo-mode rules; companion repos like ghidra-data and ghidra-extensions are out of scope.
     references/web-mode.md: Live-URL rules; no invented file paths.
     references/recovered-mode.md: Sourcemap / REA handoff and provenance rules.
     vendor/design-taste/: Taste rules and sources.json (recommend / demo-only / avoid).
     examples/cosine-site/: Worked high-level PDR for the Cosine Astro site.
     examples/signal/: Worked high-level PDR for the Signal Next.js app.
+    examples/ghidra-via-rea/NOTE.md: Shape example. Evidence cites PDR section 1 only. Not a live run.
 
 capabilities_now:
   - High-level re-skin of a local checkout: inventory.mjs then PDR.md (token table, main screens, swap list) verified by check-pdr.mjs. Proven on Cosine (Astro) and Signal (Next.js); the path is generic.
   - Six-part brand PDR via ui-pack.sh, including Java/Swing GTheme (section 5c) with lint and preview.
   - Live-site understanding via web-extract.sh (DOM, computed styles, network). Web mode leaves PDR section 4 empty unless real source files were obtained.
   - Recovered mode: sourcemap-probe --recover, then pack, tagging paths with provenance. REA (reverse-engineer-anything) handoff for Electron / app bundles; REA source recovery needs Linux x64.
-  - GTheme catalog, lint, and HTML preview tooling exists (presentation theming of Ghidra-the-app), kept distinct from Ghidra-the-engine via REA. The Ghidra-via-REA integration has not landed. This skill does not launch Ghidra or analyzeHeadless.
+  - GTheme catalog, lint, and HTML preview tooling exists (presentation theming of Ghidra-the-app), kept distinct from Ghidra-the-engine via REA.
+  - Ghidra-via-REA is documented for repo mode (after ui-pack, natives the pack cannot see) and for web/recovered mode (after web-extract, sourcemap recover, and the REA JavaScript route). scripts/ghidra-via-rea.mjs writes workspace/<job>/ghidra-evidence.json and exits non-zero when the provider is missing. This skill does not launch Ghidra or analyzeHeadless. Live proof on a named binary has not been run.
 
 not_this_repo:
   - Does not apply the reskin or rewrite the target.
@@ -59,6 +63,7 @@ critical_decisions:
   - 2026-11-05: PR #1 merged to main (286ba532) — "feat: high-level re-skin inventory and example PDRs".
   - 2026-11-08: Stitch SDK kept as sibling ~/Projects/stitch-sdk, not inside this repo.
   - 2026-11-08: Purpose made explicit — multi-system understanding, capability experiments, and license-allowing revenue repos; Cosine is not the only use.
+  - 2026-11-12: Ghidra-the-engine is REA provider id ghidra, late and optional. GTheme stays theming. Evidence stays in gitignored workspace/. Section 4 paths are not taken from decompile text. Live proof is still open.
 
 known_gotchas:
   - Never create, edit, or commit files inside the target repo. inventory.mjs exits 2 if output-dir is inside the target.
@@ -68,7 +73,9 @@ known_gotchas:
   - Web mode must not invent file paths.
   - Do not install @google/stitch-sdk or add API keys in this repo.
   - This GitHub repo currently has no LICENSE file; do not invent one. Downstream repos stood up from a PDR should use a license that allows revenue generation.
-  - Ghidra test theme removed 2026-11-12; Ghidra's role is analysis through REA (ghidra-via-rea).
+  - Ghidra test theme removed 2026-11-12; Ghidra's role is analysis through REA (ghidra-via-rea). Do not recreate a Ghidra example theme.
+  - Ghidra evidence is workspace/<job>/ghidra-evidence.json only. Never inside the target app repo. PDR section 1 may cite provenance ghidra. Do not invent section 4 paths from decompiler text.
+  - Do not vendor Ghidra or call analyzeHeadless from this repo. Do not run a live Ghidra capture until a binary is named and rea doctor --provider ghidra is healthy.
   - Playwright is pinned at 1.64.1 in package.json for web-extract.sh.
 
 important_files:
@@ -79,6 +86,10 @@ important_files:
   - path: scripts/check-pdr.mjs
     role: Acceptance check for high-level PDRs.
   - path: scripts/ui-pack.sh
-    role: Six-part pack entry.
+    role: Six-part pack entry. Runs before any Ghidra-via-REA step.
+  - path: scripts/ghidra-via-rea.mjs
+    role: Optional REA wrapper for native evidence.
+  - path: references/ghidra-via-rea.md
+    role: Pipeline, MCP/CLI selection, cold-start budget, evidence rules.
   - path: vendor/design-taste/sources.json
     role: Allowed vs banned visual sources.
