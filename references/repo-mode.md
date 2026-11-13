@@ -33,6 +33,8 @@ Vendored code under other folder names is not pruned. The depth ordering in sect
 
 ## Java/Swing and GTheme repos
 
+This section is presentation theming for a Java/Swing checkout (Ghidra-the-app). It is not Ghidra-the-engine. Native analysis goes through REA, in `references/ghidra-via-rea.md`, and only after this pack.
+
 Sections 4 to 6 look for web files, so a Swing app shows little there. When section 5c is present, the deliverable for PDR section 3 is an importable `.theme` file, not a description of one:
 
 - Set only ids from section 5c. New ids are allowed only as palette entries that other lines in the same file reference.
@@ -47,3 +49,11 @@ Sections 4 to 6 look for web files, so a Swing app shows little there. When sect
 ## Allowed claims
 
 File-path component blueprints and token injection points are allowed when the path appears in this payload. PDR section 4 maps those paths to token changes and does not change props or logic. Do not invent a path the extractor did not print.
+
+## Native binaries the pack cannot see
+
+`ui-pack.sh` runs first. It reads source and theme files. It does not decompile native executables or libraries.
+
+When a native binary in the tree has no source the pack printed, Ghidra-through-REA is optional and late. Read `references/ghidra-via-rea.md`. Write evidence only to `workspace/<job>/ghidra-evidence.json`. Cite provenance `ghidra` in PDR section 1. Do not add PDR section 4 paths from decompiler text.
+
+Section 5c and `scripts/gtheme.mjs` stay the theming path. They do not run Ghidra.

@@ -6,7 +6,9 @@ description: >
   a brand reskin, a design-token restyle, or to pack a repo's presentation
   surface. A high-level re-skin of a cloned repo runs scripts/inventory.mjs
   and writes PDR.md outside that repo. The six-part PDR runs scripts/ui-pack.sh.
-  Web mode refuses invented file paths.
+  Web mode refuses invented file paths. Native binaries the pack cannot see
+  go through REA with the Ghidra provider after the pack or the JavaScript
+  route. That path is not the GTheme Swing theme tools.
 type: workflow
 ---
 
@@ -22,6 +24,14 @@ Author the Preliminary Design Review defined in `references/pdr-system-prompt.md
 
 When a checkout and a URL are both present, file paths come only from repo mode. The URL supplies runtime evidence.
 
+Order after classification:
+
+1. Repo: `./scripts/ui-pack.sh` first. Ghidra through REA is optional and later, and only for a native binary the pack cannot see. Read `references/ghidra-via-rea.md`.
+2. Web: `./scripts/web-extract.sh`, then sourcemap recover and `ui-pack.sh` when section 5 is `recoverable`. Electron, ASAR, and other packages take the REA JavaScript route in `references/recovered-mode.md` before any Ghidra step. Ghidra then runs only on natives that route leaves over.
+3. Write the PDR last, from the pack, the runtime capture, and optional Ghidra evidence.
+
+GTheme (`scripts/gtheme.mjs`, pack section 5c) themes a Java/Swing checkout. It is not the Ghidra analysis path.
+
 ## 2. Shared constraints
 
 Do not rewrite business logic, state, API contracts, or data flow. Visual changes go through theme layers, design tokens, typography, and static asset swaps. At most five functional suggestions are allowed, and they belong only in PDR section 6. Name a source path only when a real file was extracted. A URL is not a source tree.
@@ -32,11 +42,11 @@ Repo mode runs `./scripts/ui-pack.sh <repo-dir | git-url> [output.md]` and write
 
 Web mode captures DOM, computed styles, network, and any real reverse-engineering artifacts. It refuses invented paths. PDR section 4 stays empty unless real source files were obtained. Each interceptor names its attachment method in one sentence.
 
-Recovered mode rebuilds the shipped sources with `scripts/sourcemap-probe.mjs --recover`, packs them with `ui-pack.sh`, and tags every section 4 path with its provenance.
+Recovered mode rebuilds the shipped sources with `scripts/sourcemap-probe.mjs --recover`, packs them with `ui-pack.sh`, and tags every section 4 path with its provenance. A later Ghidra evidence file may be cited in PDR section 1 as provenance `ghidra`. It does not add section 4 paths.
 
 ## 4. High-level re-skin
 
-Use this section when the ask is a high-level or short re-skin of a local checkout: a token-change table, before and after for the main screens, and a swap list of only the files that must be edited. Do not use it for the six-part brand PDR, a live URL, or a GTheme repo. Those stay in section 3.
+Use this section when the ask is a high-level or short re-skin of a local checkout: a token-change table, before and after for the main screens, and a swap list of only the files that must be edited. Do not use it for the six-part brand PDR, a live URL, a GTheme repo, or a native binary that needs Ghidra through REA. Those stay in section 3 and section 5.
 
 From the skill root:
 
@@ -74,3 +84,19 @@ node scripts/check-pdr.mjs <output-dir>/PDR.md <output-dir>/inventory.json --rep
 ```
 
 Fix every failure. The checker rejects an output inside the target, a path missing from the inventory, a missing token row, a swap import count that disagrees with the inventory, and a source that is not `recommend` or `demo-only`.
+
+## 5. Ghidra through REA
+
+Use this section only after the pack or the JavaScript route, and only for a native binary that surface did not explain. Read `references/ghidra-via-rea.md`. The worked citation is `examples/ghidra-via-rea/NOTE.md`.
+
+Prefer the REA MCP server: `REA_ANALYSIS_PROVIDER=ghidra`, or `open_binary` with `provider_id: "ghidra"`. The CLI fallback is `rea analyze <binary> --provider ghidra --format json`. REA is the long-lived entry. Ghidra runs as the headless subprocess REA spawns for that provider. Cold start is minute-scale. The default provider startup deadline is 330000 ms. `open_binary` selects the target and does not wait; the first Ghidra-backed query starts import and auto-analysis.
+
+The wrapper calls that CLI and writes the evidence file outside the target:
+
+```bash
+node scripts/ghidra-via-rea.mjs <binary> --job <job>
+```
+
+Output is `workspace/<job>/ghidra-evidence.json`. `workspace/` is gitignored. The script exits non-zero when the ghidra provider is missing and writes nothing. Pass `--from-json` when an MCP result is already in hand so the import is not run twice.
+
+PDR section 1 may cite provenance `ghidra` for that file. PDR section 4 paths still come only from the pack or from recovered source. Do not invent them from decompiler text. Do not install Ghidra from this skill. A live run on a named binary is a separate step.
