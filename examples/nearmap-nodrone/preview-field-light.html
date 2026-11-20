@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOdrone sketch — Field light (placeholder)</title>
+  <style>
+    :root {
+      --paper: #f3f0e8;
+      --card: #fffdf8;
+      --ink: #1c1c1c;
+      --line: #d9d3c7;
+      --muted: #5c564c;
+      --slot: #5c6b73;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: ui-sans-serif, system-ui, sans-serif;
+      font-size: 18px;
+    }
+    .note {
+      margin: 0;
+      padding: 10px 24px;
+      background: #efeae0;
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .strip { background: #e7efe8; padding: 14px 24px; }
+    header, section, footer { padding-left: 24px; padding-right: 24px; }
+    header {
+      height: 94px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+    }
+    .mark { font-weight: 700; letter-spacing: -0.04em; }
+    nav { display: flex; gap: 20px; font-size: 16px; }
+    .spacer { flex: 1; }
+    .btn, .texty {
+      border-radius: 16px;
+      padding: 12px 20px;
+      font-weight: 700;
+      font-size: 16px;
+      text-decoration: none;
+    }
+    .btn { background: var(--slot); color: #fff; }
+    .texty { color: var(--ink); }
+    .hero {
+      min-height: 640px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: center;
+      padding-top: 48px;
+      padding-bottom: 48px;
+    }
+    h1, h2 { letter-spacing: -0.04em; line-height: 1.05; font-weight: 600; }
+    h1 { font-size: 56px; margin: 0 0 12px; }
+    h2 { font-size: 40px; margin: 0 0 12px; }
+    .muted { color: var(--muted); }
+    .mosaic { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .tile { background: #e4ddd0; border-radius: 16px; min-height: 140px; }
+    .tile.lg { grid-column: 1 / -1; min-height: 220px; }
+    .wrap { max-width: 864px; margin: 0 auto; padding: 72px 24px 24px; }
+    .frame {
+      max-width: 1216px;
+      margin: 24px auto 64px;
+      height: 320px;
+      border-radius: 16px;
+      background: #e4ddd0;
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px;
+      border: 1px solid var(--line);
+    }
+    .dark {
+      background: #1c1c1c;
+      color: #f3f0e8;
+      border-radius: 16px;
+      padding: 56px;
+    }
+    .dark .muted { color: #c9c2b6; }
+    .grid-2 { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 16px; max-width: 1216px; margin: 0 auto 64px; }
+    .grid-4, .grid-3 { display: grid; gap: 16px; }
+    .grid-4 { grid-template-columns: 1fr 1fr; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); max-width: 1216px; margin: 0 auto 64px; }
+    .icon { width: 48px; height: 48px; border-radius: 16px; background: #e7efe8; }
+    .split {
+      max-width: 1216px;
+      margin: 0 auto 64px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 0;
+      background: var(--card);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+    .ph { min-height: 280px; background: #e4ddd0; }
+    .band {
+      max-width: 1216px;
+      margin: 0 auto 64px;
+      background: #1c1c1c;
+      color: #f3f0e8;
+      border-radius: 16px;
+      text-align: center;
+      padding: 96px 24px;
+    }
+    .foot {
+      max-width: 1216px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
+      padding-bottom: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .word { font-size: 72px; letter-spacing: -0.06em; font-weight: 700; padding: 12px 0 48px; }
+    @media (max-width: 800px) {
+      .hero, .grid-2, .grid-3, .grid-4, .split, .foot { grid-template-columns: 1fr; }
+      nav { display: none; }
+      h1 { font-size: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <p class="note">Placeholder sketch. Field-light colors are not a NOdrone brand. Accent slot #5c6b73 is a blank.</p>
+  <div class="strip">[placeholder] Announcement slot</div>
+  <header>
+    <div class="mark">[placeholder] NOdrone</div>
+    <nav>
+      <span>[placeholder] Link</span>
+      <span>[placeholder] Link</span>
+      <span>[placeholder] Link</span>
+    </nav>
+    <div class="spacer"></div>
+    <a class="texty" href="#cta">[placeholder] Text action</a>
+    <a class="btn" href="#cta">[placeholder] Primary</a>
+  </header>
+  <section class="hero">
+    <div>
+      <h1>[placeholder] Headline for the capture offer</h1>
+      <p class="muted">[placeholder] One sentence. The offer itself is an open question.</p>
+      <a class="btn" href="#cta">[placeholder] Primary</a>
+    </div>
+    <div class="mosaic" aria-hidden="true">
+      <div class="tile"></div><div class="tile"></div>
+      <div class="tile lg"></div>
+    </div>
+  </section>
+  <section class="wrap">
+    <h2>[placeholder] Centered statement</h2>
+    <p class="muted">[placeholder] Supporting line. No source copy.</p>
+  </section>
+  <div class="frame">[placeholder] Media frame</div>
+  <section class="grid-2">
+    <div class="dark">
+      <h2>[placeholder] Feature grid</h2>
+      <p class="muted">[placeholder] Left column of the two-column card.</p>
+    </div>
+    <div class="grid-4">
+      <article class="card"><div class="icon"></div><h3>[placeholder] Cell</h3><p class="muted">[placeholder] Short line.</p></article>
+      <article class="card"><div class="icon"></div><h3>[placeholder] Cell</h3><p class="muted">[placeholder] Short line.</p></article>
+      <article class="card"><div class="icon"></div><h3>[placeholder] Cell</h3><p class="muted">[placeholder] Short line.</p></article>
+      <article class="card"><div class="icon"></div><h3>[placeholder] Cell</h3><p class="muted">[placeholder] Short line.</p></article>
+    </div>
+  </section>
+  <section class="wrap"><h2>[placeholder] Section intro</h2></section>
+  <section class="grid-3">
+    <article class="card"><div class="icon"></div><h3>[placeholder] Offer</h3><p class="muted">[placeholder] Column one.</p></article>
+    <article class="card"><div class="icon"></div><h3>[placeholder] Offer</h3><p class="muted">[placeholder] Column two.</p></article>
+    <article class="card"><div class="icon"></div><h3>[placeholder] Offer</h3><p class="muted">[placeholder] Column three.</p></article>
+  </section>
+  <section class="split">
+    <div class="ph"></div>
+    <div class="card">
+      <h3>[placeholder] Split card</h3>
+      <p class="muted">[placeholder] Media on one side, lines on the other.</p>
+    </div>
+  </section>
+  <section class="wrap"><h2>[placeholder] Use cases</h2></section>
+  <section class="grid-3">
+    <article class="card"><h3>[placeholder] Use case</h3><p class="muted">[placeholder] Column.</p></article>
+    <article class="card"><h3>[placeholder] Use case</h3><p class="muted">[placeholder] Column.</p></article>
+    <article class="card"><h3>[placeholder] Use case</h3><p class="muted">[placeholder] Column.</p></article>
+  </section>
+  <section class="wrap"><h2>[placeholder] Proof row</h2></section>
+  <section class="grid-3">
+    <article class="card"><div class="tile"></div><h3>[placeholder] Card</h3><p class="muted">[placeholder] Line.</p></article>
+    <article class="card"><div class="tile"></div><h3>[placeholder] Card</h3><p class="muted">[placeholder] Line.</p></article>
+    <article class="card"><div class="tile"></div><h3>[placeholder] Card</h3><p class="muted">[placeholder] Line.</p></article>
+  </section>
+  <section class="band" id="cta">
+    <h2>[placeholder] Closing line</h2>
+    <p>[placeholder] One action. Label is an open question.</p>
+    <a class="btn" href="#cta">[placeholder] Primary</a>
+  </section>
+  <footer>
+    <div class="foot">
+      <div><strong>[placeholder]</strong><div>[placeholder] Link</div></div>
+      <div><strong>[placeholder]</strong><div>[placeholder] Link</div></div>
+      <div><strong>[placeholder]</strong><div>[placeholder] Link</div></div>
+      <div><strong>[placeholder]</strong><div>[placeholder] Link</div></div>
+      <div><strong>[placeholder]</strong><div>[placeholder] Link</div></div>
+      <div><strong>[placeholder]</strong><div>[placeholder] Link</div></div>
+    </div>
+    <div class="word">[placeholder] NOdrone</div>
+  </footer>
+</body>
+</html>
