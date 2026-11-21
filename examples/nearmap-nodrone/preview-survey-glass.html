@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOdrone sketch — Survey glass (placeholder)</title>
+  <style>
+    :root {
+      --paper: #e7e1d4;
+      --ink: #243028;
+      --line: rgba(36, 48, 40, 0.28);
+      --slot: #3d5a4c;
+      --panel: #f7f4ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", Palatino, Georgia, serif;
+    }
+    .mono { font-family: ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+    .note, .strip { margin: 0; padding: 8px 28px; border-bottom: 1px solid var(--line); }
+    header, section, footer { padding-left: 28px; padding-right: 28px; }
+    header {
+      height: 84px;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+    nav { display: flex; gap: 18px; }
+    .spacer { flex: 1; }
+    .btn {
+      border: 1px solid var(--ink);
+      border-radius: 2px;
+      padding: 8px 12px;
+      color: var(--panel);
+      background: var(--slot);
+      text-decoration: none;
+      font-family: ui-monospace, monospace;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .hero {
+      min-height: 78vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-copy { padding: 64px 28px; align-self: end; }
+    h1, h2 { font-weight: 500; letter-spacing: -0.03em; margin: 0 0 12px; }
+    h1 { font-size: 52px; }
+    h2 { font-size: 36px; }
+    .contour {
+      background-color: #d9d2c3;
+      background-image:
+        radial-gradient(circle at 30% 40%, transparent 18%, rgba(36,48,40,0.35) 19%, transparent 20%),
+        radial-gradient(circle at 55% 60%, transparent 28%, rgba(36,48,40,0.3) 29%, transparent 30%),
+        radial-gradient(circle at 70% 30%, transparent 12%, rgba(36,48,40,0.25) 13%, transparent 14%),
+        linear-gradient(rgba(36,48,40,0.12) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(36,48,40,0.12) 1px, transparent 1px);
+      background-size: auto, auto, auto, 32px 32px, 32px 32px;
+    }
+    .sheet { max-width: 1100px; margin: 0 auto; padding: 56px 28px; }
+    .rule { border-top: 1px solid var(--line); }
+    .frame, .cell, .split, .band {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 2px;
+    }
+    .frame { height: 240px; display: grid; place-items: center; margin: 24px auto 48px; max-width: 1100px; }
+    .grid-2 { display: grid; grid-template-columns: 0.7fr 1.3fr; gap: 12px; }
+    .grid-3, .quad { display: grid; gap: 12px; }
+    .quad { grid-template-columns: 1fr 1fr; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .cell { padding: 16px; }
+    .tick { width: 28px; height: 28px; border: 1px solid var(--ink); border-radius: 2px; }
+    .split { display: grid; grid-template-columns: 1.2fr 0.8fr; margin-top: 12px; }
+    .split .contour { min-height: 220px; }
+    .split div { padding: 20px; }
+    .band { text-align: center; padding: 64px 20px; margin: 24px 0 48px; }
+    .foot { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+    .word { font-size: 64px; margin: 28px 0 48px; }
+    @media (max-width: 800px) {
+      .hero, .grid-2, .grid-3, .quad, .split, .foot { grid-template-columns: 1fr; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <p class="note mono">Placeholder sketch. Survey-glass ink is not a NOdrone brand. Slot color #3d5a4c is a blank.</p>
+  <div class="strip mono">[placeholder] Announcement slot</div>
+  <header>
+    <div class="mono">[placeholder] NOdrone</div>
+    <nav class="mono">
+      <span>[placeholder] Link</span>
+      <span>[placeholder] Link</span>
+      <span>[placeholder] Link</span>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn" href="#cta">[placeholder] Primary</a>
+  </header>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="mono">[placeholder] Sheet 01</p>
+      <h1>[placeholder] Headline for the capture offer</h1>
+      <p>[placeholder] One sentence. The offer itself is an open question.</p>
+      <a class="btn" href="#cta">[placeholder] Primary</a>
+    </div>
+    <div class="contour" aria-hidden="true"></div>
+  </section>
+  <section class="sheet">
+    <h2>[placeholder] Centered statement</h2>
+    <p>[placeholder] Supporting line. No source copy.</p>
+  </section>
+  <div class="frame mono">[placeholder] Media frame</div>
+  <section class="sheet">
+    <div class="grid-2">
+      <div class="cell">
+        <h2>[placeholder] Feature grid</h2>
+        <p>[placeholder] Left column of the two-column card.</p>
+      </div>
+      <div class="quad">
+        <article class="cell"><div class="tick"></div><h3>[placeholder] Cell</h3><p>[placeholder] Short line.</p></article>
+        <article class="cell"><div class="tick"></div><h3>[placeholder] Cell</h3><p>[placeholder] Short line.</p></article>
+        <article class="cell"><div class="tick"></div><h3>[placeholder] Cell</h3><p>[placeholder] Short line.</p></article>
+        <article class="cell"><div class="tick"></div><h3>[placeholder] Cell</h3><p>[placeholder] Short line.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="sheet rule"><h2>[placeholder] Section intro</h2></section>
+  <section class="sheet">
+    <div class="grid-3">
+      <article class="cell"><div class="tick"></div><h3>[placeholder] Offer</h3><p>[placeholder] Column one.</p></article>
+      <article class="cell"><div class="tick"></div><h3>[placeholder] Offer</h3><p>[placeholder] Column two.</p></article>
+      <article class="cell"><div class="tick"></div><h3>[placeholder] Offer</h3><p>[placeholder] Column three.</p></article>
+    </div>
+  </section>
+  <section class="sheet">
+    <h2>[placeholder] Use cases</h2>
+    <div class="grid-3">
+      <article class="cell"><h3>[placeholder] Use case</h3></article>
+      <article class="cell"><h3>[placeholder] Use case</h3></article>
+      <article class="cell"><h3>[placeholder] Use case</h3></article>
+    </div>
+    <div class="split">
+      <div class="contour"></div>
+      <div>
+        <h3>[placeholder] Split card</h3>
+        <p>[placeholder] Media on one side, lines on the other.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sheet">
+    <h2>[placeholder] Proof row</h2>
+    <div class="grid-3">
+      <article class="cell"><div class="contour" style="height:120px"></div><h3>[placeholder] Card</h3></article>
+      <article class="cell"><div class="contour" style="height:120px"></div><h3>[placeholder] Card</h3></article>
+      <article class="cell"><div class="contour" style="height:120px"></div><h3>[placeholder] Card</h3></article>
+    </div>
+  </section>
+  <section class="sheet" id="cta">
+    <div class="band">
+      <h2>[placeholder] Closing line</h2>
+      <p>[placeholder] One action. Label is an open question.</p>
+      <a class="btn" href="#cta">[placeholder] Primary</a>
+    </div>
+  </section>
+  <footer class="sheet">
+    <div class="foot mono">
+      <div>[placeholder] Link</div>
+      <div>[placeholder] Link</div>
+      <div>[placeholder] Link</div>
+      <div>[placeholder] Link</div>
+      <div>[placeholder] Link</div>
+      <div>[placeholder] Link</div>
+    </div>
+    <div class="word">[placeholder] NOdrone</div>
+  </footer>
+</body>
+</html>

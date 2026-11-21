@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-11-19",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "method": "Playwright headless Chromium, read-only. Structure, layout, and computed tokens only. No page copy, image URLs, or asset bytes.",
+  "subject": {
+    "name": "NOdrone",
+    "structuralTarget": "https://www.nearmap.com/ and https://www.nearmap.com/a",
+    "sourceCheckout": null
+  },
+  "styling": {
+    "system": "Custom properties were not the surface. Header carries MUI class hooks. Type is two custom families.",
+    "evidence": [
+      "MuiAppBar",
+      "MuiPaper",
+      "MuiBox"
+    ],
+    "fonts": {
+      "display": "NibBold",
+      "body": "NearmapCircularRegular",
+      "bodySize": "18px",
+      "bodyWeight": "400",
+      "fallback": "Arial, sans-serif"
+    }
+  },
+  "tokens": {
+    "color": {
+      "page": "#ffffff",
+      "ink": "#08112e",
+      "accent": "#3448ff",
+      "announcement": "#deeeef",
+      "inverse": "#08112e",
+      "onInverse": "#ffffff"
+    },
+    "type": {
+      "display": "NibBold 64px / 600 / line-height 70.4px / tracking -1.92px",
+      "displayOnNotFound": "NibBold 80px / 600 / line-height 88px / tracking -2.4px",
+      "subhead": "body family 46px / 400 / line-height 55.2px / tracking -1.38px",
+      "body": "NearmapCircularRegular 18px / 400",
+      "ui": "18px, button weight 700"
+    },
+    "spacing": {
+      "announcementHeight": "49px",
+      "navHeight": "94px",
+      "contentWidths": [
+        "864px centered intros",
+        "1216px product and proof rows",
+        "1392px hero and use-case grid"
+      ],
+      "cardPadding": [
+        "56px 88px",
+        "96px 88px"
+      ],
+      "ctaPadding": "103px 24px",
+      "footerPadding": "56px 0px",
+      "gaps": [
+        "24px intro column",
+        "16px use-case columns",
+        "56px feature-icon grid",
+        "104px proof row",
+        "48px 16px footer"
+      ]
+    },
+    "radius": {
+      "card": "16px",
+      "primaryButton": "6px",
+      "playControl": "30px",
+      "pagerDot": "50%",
+      "page": "0px"
+    },
+    "motion": {
+      "primaryButton": "background-color, box-shadow, border-color 0.25s, 0.25s, 0.25s",
+      "playControl": "width 0.15s",
+      "pagerDot": "background-color, transform 0.45s, 0.22s",
+      "sections": "no section-level transition sampled",
+      "reducedMotion": "not sampled"
+    }
+  },
+  "buttons": [
+    {
+      "y": 73,
+      "height": 46,
+      "padding": "12px 24px",
+      "background": "#ffffff",
+      "color": "#08112e",
+      "radius": "6px",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "transition": "background-color, box-shadow, border-color 0.25s, 0.25s, 0.25s"
+    },
+    {
+      "y": 512,
+      "height": 54,
+      "padding": "16px 40px",
+      "background": "#ffffff",
+      "color": "#08112e",
+      "radius": "6px",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "transition": "background-color, box-shadow, border-color 0.25s, 0.25s, 0.25s"
+    },
+    {
+      "y": 512,
+      "height": 54,
+      "padding": "16px 40px",
+      "background": "#ffffff",
+      "color": "#08112e",
+      "radius": "6px",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "transition": "background-color, box-shadow, border-color 0.25s, 0.25s, 0.25s"
+    },
+    {
+      "y": 512,
+      "height": 54,
+      "padding": "16px 40px",
+      "background": "#ffffff",
+      "color": "#08112e",
+      "radius": "6px",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "transition": "background-color, box-shadow, border-color 0.25s, 0.25s, 0.25s"
+    },
+    {
+      "y": 1466,
+      "height": 54,
+      "padding": "16px 24px",
+      "background": "#3448ff",
+      "color": "#ffffff",
+      "radius": "30px",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "transition": "width 0.15s"
+    },
+    {
+      "y": 4263,
+      "height": 54,
+      "padding": "16px 24px",
+      "background": "#3448ff",
+      "color": "#ffffff",
+      "radius": "30px",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "transition": "width 0.15s"
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "url": "https://www.nearmap.com/",
+      "httpStatus": 200,
+      "scrollHeight": 9532,
+      "sections": [
+        {
+          "id": "home-announcement",
+          "order": 1,
+          "role": "announcement",
+          "componentType": "announcement strip",
+          "layout": "Full-width strip above the nav.",
+          "box": {
+            "y": 0,
+            "h": 49,
+            "w": 1440
+          },
+          "tokens": {
+            "background": "#deeeef",
+            "color": "#08112e",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "mediaFrames": 0
+        },
+        {
+          "id": "home-nav",
+          "order": 2,
+          "role": "nav",
+          "componentType": "nav",
+          "layout": "Horizontal bar over the hero. Wordmark, text links, one primary button. Transparent surface.",
+          "box": {
+            "y": 49,
+            "h": 94,
+            "w": 1440
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#000000 / 0.87",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "mediaFrames": 0
+        },
+        {
+          "id": "home-hero",
+          "order": 3,
+          "role": "hero",
+          "componentType": "carousel hero",
+          "layout": "Full-bleed block. Display type over a media mosaic. Circular pager controls.",
+          "box": {
+            "y": 49,
+            "h": 704,
+            "w": 1440
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "94px 0px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NibBold",
+              "fontSize": "64px",
+              "fontWeight": "600",
+              "letterSpacing": "-1.92px",
+              "lineHeight": "70.4px",
+              "color": "#ffffff"
+            }
+          },
+          "gridTracks": 2,
+          "gridColumns": "525px 600px",
+          "mediaFrames": 9
+        },
+        {
+          "id": "home-statement",
+          "order": 4,
+          "role": "statement",
+          "componentType": "centered statement",
+          "layout": "Single centered column, about 864px, display heading, no media.",
+          "box": {
+            "y": 753,
+            "h": 424,
+            "w": 1216
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "72px 0px 24px",
+            "gap": "24px",
+            "radius": "0px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NibBold",
+              "fontSize": "64px",
+              "fontWeight": "600",
+              "letterSpacing": "-1.92px",
+              "lineHeight": "70.4px",
+              "color": "#08112e"
+            }
+          },
+          "gridTracks": 1,
+          "gridColumns": "864px",
+          "mediaFrames": 0
+        },
+        {
+          "id": "home-media-stage-1",
+          "order": 5,
+          "role": "media-stage",
+          "componentType": "media stage",
+          "layout": "Wide embedded media frame with one pill control.",
+          "box": {
+            "y": 1177,
+            "h": 633,
+            "w": 1440
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "40px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "mediaFrames": 1
+        },
+        {
+          "id": "home-feature-grid-1",
+          "order": 6,
+          "role": "feature-grid",
+          "componentType": "product feature grid",
+          "layout": "Dark card. Two columns (text, then a 2×2 icon grid).",
+          "box": {
+            "y": 1850,
+            "h": 598,
+            "w": 1392
+          },
+          "tokens": {
+            "background": "#08112e",
+            "color": "#08112e",
+            "padding": "96px 88px",
+            "gap": "16px 32px",
+            "radius": "16px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NibBold",
+              "fontSize": "64px",
+              "fontWeight": "600",
+              "letterSpacing": "-1.92px",
+              "lineHeight": "70.4px",
+              "color": "#ffffff"
+            }
+          },
+          "gridTracks": 2,
+          "gridColumns": "424px 760px",
+          "mediaFrames": 4
+        },
+        {
+          "id": "home-section-intro-1",
+          "order": 7,
+          "role": "section-intro",
+          "componentType": "section intro",
+          "layout": "Single centered column, display heading.",
+          "box": {
+            "y": 2488,
+            "h": 290,
+            "w": 1216
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "72px 0px 24px",
+            "gap": "24px",
+            "radius": "0px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NibBold",
+              "fontSize": "64px",
+              "fontWeight": "600",
+              "letterSpacing": "-1.92px",
+              "lineHeight": "70.4px",
+              "color": "#08112e"
+            }
+          },
+          "gridTracks": 1,
+          "gridColumns": "864px",
+          "mediaFrames": 0
+        },
+        {
+          "id": "home-product-blocks-1",
+          "order": 8,
+          "role": "product-blocks",
+          "componentType": "product blocks",
+          "layout": "Three columns inside about a 1216px row. One icon per column.",
+          "box": {
+            "y": 2778,
+            "h": 600,
+            "w": 1392
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "56px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "gridTracks": 3,
+          "gridColumns": "405.328px 405.328px 405.344px",
+          "mediaFrames": 3
+        },
+        {
+          "id": "home-split-1",
+          "order": 9,
+          "role": "split",
+          "componentType": "split product card",
+          "layout": "Split card, flex row-reverse, 16px radius, one media frame.",
+          "box": {
+            "y": 3378,
+            "h": 549,
+            "w": 1392
+          },
+          "tokens": {
+            "background": "#ffffff",
+            "color": "#08112e",
+            "padding": "56px 88px",
+            "gap": "normal",
+            "radius": "16px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NearmapCircularRegular",
+              "fontSize": "46px",
+              "fontWeight": "400",
+              "letterSpacing": "-1.38px",
+              "lineHeight": "55.2px",
+              "color": "#08112e"
+            }
+          },
+          "mediaFrames": 1
+        },
+        {
+          "id": "home-media-stage-2",
+          "order": 10,
+          "role": "media-stage",
+          "componentType": "media stage",
+          "layout": "Wide embedded media frame with one pill control.",
+          "box": {
+            "y": 3927,
+            "h": 727,
+            "w": 1440
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "40px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "mediaFrames": 1
+        },
+        {
+          "id": "home-section-intro-2",
+          "order": 11,
+          "role": "section-intro",
+          "componentType": "section intro",
+          "layout": "Single centered column, display heading.",
+          "box": {
+            "y": 4653,
+            "h": 393,
+            "w": 1216
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "72px 0px 24px",
+            "gap": "24px",
+            "radius": "0px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NibBold",
+              "fontSize": "64px",
+              "fontWeight": "600",
+              "letterSpacing": "-1.92px",
+              "lineHeight": "70.4px",
+              "color": "#08112e"
+            }
+          },
+          "gridTracks": 1,
+          "gridColumns": "864px",
+          "mediaFrames": 0
+        },
+        {
+          "id": "home-use-case-1",
+          "order": 12,
+          "role": "use-case",
+          "componentType": "use-case row",
+          "layout": "Three equal columns of icons, then a 16px-radius split card.",
+          "box": {
+            "y": 5046,
+            "h": 821,
+            "w": 1392
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "gridTracks": 3,
+          "gridColumns": "453.328px 453.328px 453.344px",
+          "mediaFrames": 4
+        },
+        {
+          "id": "home-split-2",
+          "order": 13,
+          "role": "split",
+          "componentType": "split product card",
+          "layout": "Split card, flex row, 16px radius, one media frame.",
+          "box": {
+            "y": 5868,
+            "h": 549,
+            "w": 1392
+          },
+          "tokens": {
+            "background": "#ffffff",
+            "color": "#08112e",
+            "padding": "56px 88px",
+            "gap": "normal",
+            "radius": "16px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NearmapCircularRegular",
+              "fontSize": "46px",
+              "fontWeight": "400",
+              "letterSpacing": "-1.38px",
+              "lineHeight": "55.2px",
+              "color": "#08112e"
+            }
+          },
+          "mediaFrames": 1
+        },
+        {
+          "id": "home-split-3",
+          "order": 14,
+          "role": "split",
+          "componentType": "split product card",
+          "layout": "Split card, flex row-reverse, 16px radius, one media frame.",
+          "box": {
+            "y": 6416,
+            "h": 549,
+            "w": 1392
+          },
+          "tokens": {
+            "background": "#08112e",
+            "color": "#08112e",
+            "padding": "56px 88px",
+            "gap": "normal",
+            "radius": "16px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NearmapCircularRegular",
+              "fontSize": "46px",
+              "fontWeight": "400",
+              "letterSpacing": "-1.38px",
+              "lineHeight": "55.2px",
+              "color": "#ffffff"
+            }
+          },
+          "mediaFrames": 1
+        },
+        {
+          "id": "home-section-intro-3",
+          "order": 15,
+          "role": "section-intro",
+          "componentType": "section intro",
+          "layout": "Single centered column, display heading.",
+          "box": {
+            "y": 6965,
+            "h": 228,
+            "w": 1216
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "72px 0px 24px",
+            "gap": "24px",
+            "radius": "0px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NibBold",
+              "fontSize": "64px",
+              "fontWeight": "600",
+              "letterSpacing": "-1.92px",
+              "lineHeight": "70.4px",
+              "color": "#08112e"
+            }
+          },
+          "gridTracks": 1,
+          "gridColumns": "864px",
+          "mediaFrames": 0
+        },
+        {
+          "id": "home-proof-1",
+          "order": 16,
+          "role": "proof",
+          "componentType": "proof cards",
+          "layout": "Three equal cards. Each card is a landscape image over a short stack.",
+          "box": {
+            "y": 7193,
+            "h": 558,
+            "w": 1216
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "gridTracks": 3,
+          "gridColumns": "336px 336px 336px",
+          "mediaFrames": 3
+        },
+        {
+          "id": "home-cta",
+          "order": 17,
+          "role": "cta",
+          "componentType": "closing CTA",
+          "layout": "Inverse band, centered display heading, one button.",
+          "box": {
+            "y": 7792,
+            "h": 714,
+            "w": 1392
+          },
+          "tokens": {
+            "background": "#08112e",
+            "color": "#08112e",
+            "padding": "103px 24px",
+            "gap": "normal",
+            "radius": "16px",
+            "fontSize": "18px",
+            "heading": {
+              "fontFamily": "NibBold",
+              "fontSize": "64px",
+              "fontWeight": "600",
+              "letterSpacing": "-1.92px",
+              "lineHeight": "70.4px",
+              "color": "#ffffff"
+            }
+          },
+          "mediaFrames": 0
+        },
+        {
+          "id": "home-footer",
+          "order": 18,
+          "role": "footer",
+          "componentType": "footer",
+          "layout": "Link grid of 6 columns, then a display logotype.",
+          "box": {
+            "y": 8586,
+            "h": 946,
+            "w": 1392
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "56px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "gridTracks": 6,
+          "gridColumns": "189.328px 189.328px 189.328px 189.344px 189.328px 189.328px",
+          "mediaFrames": 0
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "url": "https://www.nearmap.com/a",
+      "httpStatus": 404,
+      "scrollHeight": 1968,
+      "sections": [
+        {
+          "id": "a-nav",
+          "order": 1,
+          "role": "nav",
+          "componentType": "nav",
+          "layout": "Horizontal bar. Wordmark, text links, one primary button. Solid surface.",
+          "box": {
+            "y": 0,
+            "h": 94,
+            "w": 1440
+          },
+          "tokens": {
+            "background": "#ffffff",
+            "color": "#ffffff",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "mediaFrames": 0
+        },
+        {
+          "id": "a-not-found",
+          "order": 2,
+          "role": "not-found",
+          "componentType": "not-found template",
+          "layout": "Stacked kicker, display heading, one line, one wide image. No sales sections.",
+          "box": {
+            "y": 170,
+            "h": 852,
+            "w": 1440
+          },
+          "tokens": {
+            "background": "#ffffff",
+            "color": "#08112e",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "mediaFrames": 1
+        },
+        {
+          "id": "a-footer",
+          "order": 3,
+          "role": "footer",
+          "componentType": "footer",
+          "layout": "Link grid of 6 columns, then a display logotype.",
+          "box": {
+            "y": 1022,
+            "h": 946,
+            "w": 1392
+          },
+          "tokens": {
+            "background": "#000000 / 0.00",
+            "color": "#08112e",
+            "padding": "56px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "fontSize": "18px"
+          },
+          "gridTracks": 6,
+          "gridColumns": "189.328px 189.328px 189.328px 189.344px 189.328px 189.328px",
+          "mediaFrames": 0
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "https://www.nearmap.com/a returned HTTP 404 on 2026-11-19. https://www.nearmap.com/a/ ends at the same URL and the same status. The inventory records that not-found template. It does not invent a second sales page.",
+    "No visible customer-logo rail was in the measured homepage DOM. Off-screen clusters belonged to closed menus (negative y) and are not sections.",
+    "Announcement strip was present on the homepage load (49px, #deeeef) and absent on the /a load."
+  ]
+}
