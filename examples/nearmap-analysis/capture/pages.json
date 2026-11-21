@@ -1,0 +1,116 @@
+{
+  "captured_at": "2026-11-21T02:08:51.427Z",
+  "auth": "unauthenticated; no credentials submitted",
+  "pages": [
+    {
+      "requested_url": "https://www.nearmap.com/",
+      "final_url": "https://www.nearmap.com/",
+      "http_status": 200,
+      "title": "High-res Aerial Maps & Property Intelligence | Nearmap",
+      "gate": "public",
+      "canvas_count": 0,
+      "password_field": false,
+      "login_text": true,
+      "html_bytes": 613690
+    },
+    {
+      "requested_url": "https://www.nearmap.com/products/mapbrowser",
+      "final_url": "https://www.nearmap.com/products/mapbrowser",
+      "http_status": 200,
+      "title": "MapBrowser | Aerial Maps Measurement Software | Nearmap",
+      "gate": "public",
+      "canvas_count": 0,
+      "password_field": false,
+      "login_text": true,
+      "html_bytes": 565308
+    },
+    {
+      "requested_url": "https://www.nearmap.com/products/imagery",
+      "final_url": "https://www.nearmap.com/products/imagery",
+      "http_status": 200,
+      "title": "Aerial Imagery | High Resolution Aerial Images | Nearmap",
+      "gate": "public",
+      "canvas_count": 0,
+      "password_field": false,
+      "login_text": true,
+      "html_bytes": 545522
+    },
+    {
+      "requested_url": "https://www.nearmap.com/ai-insights",
+      "final_url": "https://www.nearmap.com/ai-insights?category=All",
+      "http_status": 200,
+      "title": "AI insights trained on accurate data | Nearmap",
+      "gate": "public",
+      "canvas_count": 0,
+      "password_field": false,
+      "login_text": true,
+      "html_bytes": 505047
+    },
+    {
+      "requested_url": "https://www.nearmap.com/products/insights",
+      "final_url": "https://www.nearmap.com/products/insights",
+      "http_status": 200,
+      "title": "Replace uncertainty with evidence | Nearmap",
+      "gate": "public",
+      "canvas_count": 0,
+      "password_field": false,
+      "login_text": true,
+      "html_bytes": 506949
+    },
+    {
+      "requested_url": "https://www.nearmap.com/products/integrations-apis",
+      "final_url": "https://www.nearmap.com/products/integrations-apis",
+      "http_status": 200,
+      "title": "Integrations & APIs | Nearmap",
+      "gate": "public",
+      "canvas_count": 0,
+      "password_field": false,
+      "login_text": true,
+      "html_bytes": 411407
+    },
+    {
+      "requested_url": "https://apps.nearmap.com/maps",
+      "final_url": "https://admin.nearmap.com/api/identityserver/v1/login?signin={redacted}",
+      "http_status": 200,
+      "title": "Nearmap Login | MapBrowser and MyAccount",
+      "gate": "login-gate",
+      "canvas_count": 0,
+      "password_field": true,
+      "login_text": true,
+      "html_bytes": 0
+    },
+    {
+      "requested_url": "https://apps.nearmap.com/roof-assessment",
+      "final_url": "https://admin.nearmap.com/api/identityserver/v1/login?signin={redacted}",
+      "http_status": 200,
+      "title": "Nearmap Login | MapBrowser and MyAccount",
+      "gate": "login-gate",
+      "canvas_count": 0,
+      "password_field": true,
+      "login_text": true,
+      "html_bytes": 0
+    },
+    {
+      "requested_url": "https://www.nearmap.com/customer-stories/aerial-imagery-helps-eastvale-plan-and-develop",
+      "final_url": "https://www.nearmap.com/customer-stories/aerial-imagery-helps-eastvale-plan-and-develop",
+      "http_status": 200,
+      "title": "Eastvale Construction and Development Monitoring | Customer Story | Nearmap",
+      "gate": "public",
+      "canvas_count": 0,
+      "password_field": false,
+      "login_text": true,
+      "html_bytes": 392768
+    },
+    {
+      "requested_url": "https://help.nearmap.com/",
+      "final_url": "https://help.nearmap.com/",
+      "http_status": 200,
+      "title": "Home - Help Center",
+      "gate": "public",
+      "canvas_count": 0,
+      "password_field": false,
+      "login_text": true,
+      "html_bytes": 804206
+    }
+  ]
+}

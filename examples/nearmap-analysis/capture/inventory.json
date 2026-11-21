@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-11-21T02:08:51.428Z",
+  "entry": "examples/nearmap-analysis/capture/entry.html",
+  "pages": 10,
+  "bundles_saved": 193,
+  "bundles_skipped": 1,
+  "total_script_bytes": 30783020,
+  "source_maps_declared": 1,
+  "source_maps_saved": 0,
+  "network_shapes": 436,
+  "aborted_imagery": 299,
+  "aborted_mesh": 0,
+  "keyword_hits": 444,
+  "gates": [
+    "https://apps.nearmap.com/maps",
+    "https://apps.nearmap.com/roof-assessment"
+  ],
+  "raw_bundles": "workspace/nearmap/bundles (gitignored)"
+}

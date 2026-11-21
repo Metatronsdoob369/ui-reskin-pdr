@@ -1,5 +1,9 @@
 # Architectural journal
 
+## 2026-11-20 — Nearmap REA analysis, not a reskin
+
+Context: the Nearmap-to-NOdrone PDR (PR #5) studied the marketing surface. This job studies how the public MapBrowser scripts implement 3D, survey dates, and AI overlays. Decision: capture unauthenticated pages only, keep raw bundles in gitignored `workspace/nearmap/`, and write `examples/nearmap-analysis/REPORT.md`. MapBrowser's script shell is public; the identity login gates the live viewer. No native binary turned up, so Ghidra stays unused. Secrets shipped in the client bundle are not copied into git.
+
 ## 2026-11-08 — Purpose made explicit via Thoth
 
 Context: agents could read `examples/cosine-site` first and treat this as a Cosine-only reskin tool. Decision: add `.thoth/memory.yaml` plus hooks so every session sees the real scope (understand different systems, experiment with capabilities, stand up license-allowing revenue-generating repos). Alternatives: only rewrite `SKILL.md` (easy to skip) or wait for a README (none exists). Outcome: hook files point at the manifest.

@@ -1,0 +1,195 @@
+{
+  "captured_at": "2026-11-21T02:08:51Z",
+  "policy": "Short redacted windows from first-party bundles saved under gitignored workspace/nearmap/bundles. Token and key literals are replaced with {redacted}.",
+  "items": [
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 20,
+      "needle": "cesiumViewer",
+      "excerpt": ">v,r6:()=>c,zj:()=>p,sf:()=>h,O6:()=>u,Vq:()=>g,uK:()=>m});var a=r(96540),i=r(5556),n=r.n(i),o=r(80083),s=r(75596),l=r(48024),d=r(56611),c=\"cesiumViewer\",u=()=>{var e=(0,s.nL)(c),t=null==e?void 0:e.viewer;return null!=t&&t.isDestroyed()?null:t},p=()=>{var e=u();return null==e?void 0:e.camera},m=()=>(0,s.nL)(c).sharedViewData,g=()=>{var e=(0,s.nL)(c);return null==e?void 0:e.viewerDuck},h=()=>{var e=g();return(0,o.d4)(",
+      "id": "A-viewers"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 1,
+      "needle": "openLayersViewer",
+      "excerpt": "ap:n().object,olLayerGroup:n().object},l.propTypes={map:n().object,children:n().any};var d=r(75596),c=()=>{var e;return null===(e=(0,d.nL)(\"openLayersViewer\"))||void 0===e?void 0:e.map},u=r(52102),p=r(54051),m=r(34474),g=r(58704),h=r(91765),v=r(11854),f=r(6391),y=r(80083),C=r(2543),b=r(15340),T=r(83874),x=r(84427),I=r(48024),E=(0,I.nI)(\"openLayers\"),S=(0,I.nZ)(E),R=(e,t)=>T.Dy.conversions.degreesToRadians(T.Dy.roundi",
+      "id": "A-openlayers"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 10,
+      "needle": "/meshes/v1/meshes/",
+      "excerpt": "Offset:c().number};const L=w;var k=e=>{var{cesiumRoot:t,rootPath:r}=e.properties;return r?`https://${(0,l.Km)()}${r}`:`https://${(0,l.Km)()}/meshes/v1/meshes/${t}`},M=()=>{var e,t=(0,o.Nv)(),r=(0,s.AS)(),a=(0,i.d4)(t.selectors.token),l=(0,i.d4)(r.selectors.displayed3DSurvey),d=(0,n.sf)();return(0,v.jsxs)(v.Fragment,{children:[null==l?void 0:l.resources[\"3d\"].map(e=>(0,v.jsx)(y,{surveyUrl:k(e),accessToken:a,config:d},",
+      "id": "A-mesh-url"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 10,
+      "needle": "foveatedScreenSpaceError",
+      "excerpt": "[e,t]),(0,a.useEffect)(()=>{if((0,g.oI)(r)&&s){var e=null;return(async()=>{try{e=await p.A.fromUrl(s,{show:!0,ellipsoid:(new m.A).ellipsoid,foveatedScreenSpaceError:!0,cacheBytes:1073741824,maximumCacheOverflowBytes:1073741824}),r.scene.primitives.add(e),r.scene.requestRender(),o(e)}catch(e){}})(),()=>{e&&!e.isDestroyed()&&r.scene.primitives.remove(e)}}},[r,s]),i})(t,i),s=(0,n.O6)(),l=(0,n.uK)();(0,a.useEffect)(()=>{",
+      "id": "A-tileset-fromUrl"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 10,
+      "needle": "terrain-quantized-mesh",
+      "excerpt": "{var t=(0,n.O6)(),r=(0,a.useCallback)(async()=>{try{if(!t||!e)return;t.terrainProvider=await I.A.fromUrl(`https://maps.tilehosting.com/data/terrain-quantized-mesh/?key=${e}`),t.scene.requestRender()}catch(e){}},[t,e]);return(0,a.useEffect)(()=>(r(),()=>{t.isDestroyed()||(t.terrainProvider=new E.A)}),[t,e,r]),null};S.propTypes={mapTilerKey:c().string.isRequired};const R=S;var A=r(8390),w=({ionAccessToken:e,heightOffse",
+      "id": "A-terrain-quantized-mesh"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 10,
+      "needle": "key:\"nearmap-3d\"",
+      "excerpt": "M.attributes={key:\"nearmap-3d\",label:\"3D\",viewer:n.r6,hasLookAtPosition:!0,shouldUpdateCenterOnRotate:!0}",
+      "id": "A-baselayer-3d"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 20,
+      "needle": "pitch:w.A.toRadians(-90)",
+      "excerpt": ":r,latitude:a}=t.positionCartographic,i=A.A.toCartesian(new A.A(r,a,C.Wp.zoomToAltitude(18)));t.flyTo({destination:i,orientation:{heading:0,pitch:w.A.toRadians(-90)}})}},[t,e]),null};Y.propTypes={cameraResetKey:n().number};const K=Y;var J=r(74848),X=[\"WHEEL\",\"PINCH\"],Q=[\"PINCH\",\"RIGHT_DRAG\",{eventType:\"LEFT_DRAG\",modifier:\"ALT\"}];const ee=()=>{var e=g(),t=(0,o.d4)(e.selectors.interactionState),r=(0,o.d4)(e.selectors.",
+      "id": "A-flyto"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 4,
+      "needle": "/tiles/v3/",
+      "excerpt": "&(e=>8===e.length)(n)?d=`&until=${n.slice(0,4)}-${n.slice(4,6)}-${n.slice(6)}`:n&&(c=`&surveyid=${n}`),o.Yj.singleLine`https://${(0,l.Km)()}/tiles/v3/     ${a}/     ${r}/${e}/${t}.${s}     ?tertiary=${i}     ${d}     ${c}   `};const c=r.p+\"a26d0af421ea5a0001e6.png\",u=r.p+\"883c837ce6708644d8f3.png\";var p=r(92390),m=r.n(p),g=(e,t)=>{var r=document.createElement(\"canvas\");return r.width=e,r.height=t,[r,r.getContext(\"2d\"",
+      "id": "A-imagery-template"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 10,
+      "needle": "([i,n,o])=>(i=Math.round(i)",
+      "excerpt": "10,e=>(0,l.zr)(e,100)),E=T((0,l.GO)(\"nearmap-tile\",I)),S=T((0,l.GO)(\"here-satellite\",I)),R=T((0,l.GO)(\"here-streets\",I)),A=(e,t,r,a=\"img\")=>([i,n,o])=>(i=Math.round(i),d(n,o,i,t,\"nearmap-vertical\"===e?\"none\":\"satellite\",r,a)),w=async(e,t)=>{var[,,r,a,i]=e.match(/v3\\/(.+?)\\/(.+?)\\/(.+?)\\/(.+?)\\.img/),n=2**(r-20),[l,d,c]=(([e,t,r],a)=>{var i=e-a,n=2**i,o=i>0?Math.floor(t/n):t,s=i>0?Math.floor(r/n):r;return[Math.min(a,e",
+      "id": "A-imagery-zxy"
+    },
+    {
+      "file_key": "cesium",
+      "file": "aa21ab41439c9969-cesium-f4e1cf94d34d9122d042.js",
+      "url": "https://apps.nearmap.com/maps/cesium-f4e1cf94d34d9122d042.js",
+      "line": 2,
+      "needle": "CESIUM_3D_TILE_MASK",
+      "excerpt": "ngth,_}},r=h.A.fromCache({blending:p.A.ALPHA_BLEND,depthMask:!0,depthTest:{enabled:!0},stencilTest:m.A.setCesium3DTileBit(),stencilMask:m.A.CESIUM_3D_TILE_MASK});e._drawCommand=t.createViewportQuadCommand(n,{uniformMap:i,renderState:r,pass:d.A.CESIUM_3D_TILE,owner:e}),e._clearCommand=new c.A({framebuffer:e.framebuffer,color:new o.A(0,0,0,0),depth:1,renderState:h.A.fromCache(),pass:d.A.CESIUM_3D_TILE,owner:e})}(e,t)}f",
+      "id": "A-cesium-3dtiles-symbol"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 10,
+      "needle": "coverage/v2",
+      "excerpt": ":[e.lng,e.lat],width:t,length:t,arrangement:0},0);return[...r,r[0]].flat(1).join(\",\")}}get coverageV2Root(){return`https://${this.hostname}/coverage/v2`}surveysInfoUrlAtLocation(e,t){var r=new URL(`${this.coverageV2Root}/point/${e.lng},${e.lat}`);return Object.keys(t||{}).forEach(e=>r.searchParams.set(e,t[e])),r.toString()}surveyInfoUrlForSurveyId(e,t){var r=new URL(`${this.coverageV2Root}/surveys/${e}`);return Objec",
+      "id": "B-coverage-root"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 10,
+      "needle": "resources:\"3d\"",
+      "excerpt": "atus!==d)throw new Error(\"fetch error\");return await p.json()}async fetch3DSurveysForBounds(e,t){return await this.fetchSurveysForBounds(e,{resources:\"3d\",fields:t.join(\",\")})}async checkLatestSurveyMatching(e,t){var r=await this.fetchLineSurveys({lineGeoJSON:t,tiles:e});if(0===r.surveys.length)return{value:null};var a=r.surveys[0];return{value:i.p6.convertDateString(a.captureDate,i.p6.CAPTURE_DATE_FORMAT,i.p6.SURVEY",
+      "id": "B-fetch-3d-surveys"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 1,
+      "needle": "captureDate:e.captureDate",
+      "excerpt": "T1)(V,e,t)}function*H(e,t){try{var r=yield(0,L.Lt)(e.dependencies.identityDuck.selectors.token);return(yield(0,M.SE)(t,r)).results.map(e=>({captureDate:e.captureDate,id:e.id,perspective:e.perspective,postcat:e.postcat,surveyId:e.surveyId,systemVersion:e.systemVersion}))}catch(t){return t instanceof M.cO?yield(0,L.yJ)(e.actions.addError({message:t.responsePayload.message,additionalDetails:t.responsePayload,responseSta",
+      "id": "B-capture-date"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 1,
+      "needle": "&until=",
+      "excerpt": "(),resolutions:(0,g.Gf)(S,C,24),tileSize:[C,C],MAX_ZOOM:24,MIN_ZOOM:1}),A=[C,C],w=([e,t,r],a,i)=>((e,t,r)=>{var[a,i,n]=e,o=\"\";return r&&(o=`&until=${y()(r,\"YYYYMMDD\").format(\"YYYY-MM-DD\")}`),p.Yj.singleLine`https://${(0,m.Km)()}/predictions/v1/raster/${a}/${i}/${n}.tif?     classes=${t}     ${o}   `})([e,t,r],a,i),L=async(e,t,r,a,i,n)=>{var o=i?{Authorization:`Bearer ${i}`}:{},s=await E(t,{redirect:\"manual\",headers:{",
+      "id": "B-until-or-surveyid"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 1,
+      "needle": "splitterPosition:50",
+      "excerpt": "(0,o.jsx)(le,{duck:e,children:t});de.propTypes={children:n().node.isRequired};const ce=de;var ue={splitterIsActive:!1,mirrorViewIsActive:!1,splitterPosition:50,rotationOffset:0};const pe=({types:e})=>(0,I.U1)(ue,{[e.SET_SPLITTER_IS_ACTIVE]:(e,{isActive:t})=>{!e.splitterIsActive&&t&&(e.splitterPosition=50),e.splitterIsActive=t,t&&e.mirrorViewIsActive&&(e.mirrorViewIsActive=!1)},[e.SET_SPLITTER_POSITION]:(e,{position:t",
+      "id": "B-splitter-state"
+    },
+    {
+      "file_key": "maps-app",
+      "file": "62e9375fd72790fe-app-af97ece3144311838b80.js",
+      "url": "https://apps.nearmap.com/maps/app-af97ece3144311838b80.js",
+      "line": 1,
+      "needle": "isSplitterActive",
+      "excerpt": ")(e.selectors.areaMeta);return r&&(t===xt.$t.Create||t===xt.$t.Edit)},Ot=()=>{var e=(0,n.d4)(Lt),t=It(),r=!e&&!t,a=!t,{isMirrorViewActive:o,isSplitterActive:i}=(0,ge.Zh)(r,a),{isMirrorViewAllowed:s,isSplitterAllowed:l}=(0,ge.Ds)(r,a);return{isMirrorViewActive:o,isSplitterActive:i,isMirrorViewAllowed:s,isSplitterAllowed:l}},Dt=\"map-context-menu\",Pt=\"layer-panel\",wt=\"layer-context-menu\",jt=\"keyboard-shortcut\",Mt=\"inspe",
+      "id": "B-splitter-mask"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 4,
+      "needle": "/ai/viewer/v1/surveys/",
+      "excerpt": " a?u:n?m:p},[p,u,m,i]);return(0,a.useCallback)(e=>f(e)[v(e)],[f,v])},Ee=[256,256],Se=([e,t,r],a,i,n)=>((e,t,r,a,i,n)=>`https://${(0,m.Km)()}/ai/viewer/v1/surveys/${a}/vectormap/${e}/${t}/${r}.mvt?classes=${i.join(\",\")}&prerelease=${n}`)(e,t,r,a,i,n),Re=({surveyId:e,baseColor:t,fillOpacity:r,strokeThickness:i,confidence:n,fidelity:o,brightness:s,accessToken:c,minZoom:u,maxZoom:p,selectedFeatures:m,customLayerPropertie",
+      "id": "C-mvt-url"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 4,
+      "needle": "nearmap-ai-vectors-mvt",
+      "excerpt": ":C,splitterPosition:b,isMirrorViewActive:T,prerelease:I})=>{var E=`ai-vectors-layer-${f.join(\"-\")}-${y}`,S=`${E}-vector`,R=`${S}-source`,A=\"nearmap-ai-vectors-mvt\",w=(0,a.useMemo)(()=>m.map(({properties:e})=>e.id),[m]),[L,k]=(0,a.useState)([]),M=(0,a.useCallback)(t=>Se(t,e,f,I),[e,f,I]),O=(0,a.useMemo)(()=>((e,t)=>(r,a)=>{var i=r;i.setLoader(X(i,a,e,t))})(A,c),[A,c]),N=(0,l.gN)(),j=(0,a.useCallback)(e=>{e.context.sav",
+      "id": "C-mvt-layer"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 4,
+      "needle": "forEachFeatureAtPixel",
+      "excerpt": ",y:r.clientY},k(d,_t).dispatchEvent({type:\"select\"}),A(),!1},[R,O,d]),j=(0,n.useCallback)(({map:e,pixel:t,originalEvent:r})=>{var a=[];if(e.forEachFeatureAtPixel(t,(e,i)=>{if(e){var n,o=(null!==(n=null==i?void 0:i.get(C.GF.yI.SelectInteraction))&&void 0!==n?n:{})[C.GF.yI.IsSelectInteractionAllowed],s=d.getCoordinateFromPixel([r.clientX-R,r.clientY]);if(o&&!o(t,e,s))return;a.push({feature:e,layer:i})}},{hitTolerance:h",
+      "id": "C-hit-test"
+    },
+    {
+      "file_key": "maps-app",
+      "file": "62e9375fd72790fe-app-af97ece3144311838b80.js",
+      "url": "https://apps.nearmap.com/maps/app-af97ece3144311838b80.js",
+      "line": 13,
+      "needle": "name:\"Swimming Pool\"",
+      "excerpt": "tural body of water that is not built for swimming.\",docs:\"https://help.nearmap.com/kb/articles/804-0-water-body\",color:\"#336aff\"},{id:1001,name:\"Swimming Pool\",description:\"A man-made body of water designed for swimming.\",docs:\"https://help.nearmap.com/kb/articles/805-01-swimming-pool\",color:\"#336aff\"},{id:1002,name:\"Roof\",description:\"A permanent roof covering a building, that is not designed to serve other functio",
+      "id": "C-pool-class"
+    },
+    {
+      "file_key": "maps-libs",
+      "file": "18f1773367e16203-libs-f810ea1fa767dbb051ab.js",
+      "url": "https://apps.nearmap.com/maps/libs-f810ea1fa767dbb051ab.js",
+      "line": 4,
+      "needle": "AI_VECTORS_LAYER_GROUP",
+      "excerpt": "!0})},18493:(e,t,r)=>{r.d(t,{Bi:()=>s,Ni:()=>Q,sU:()=>o,mY:()=>R,XC:()=>m,Qo:()=>ee,VX:()=>w});var a=r(86166),i=r(23588),n=r(83874),o=16,s={AI_VECTORS_LAYER_GROUP:\"ai-vectors-layer-group\",AI_VECTORS:\"ai-vectors\"},l=[1002,1011],d=e=>\"classes\"in e,c=(e,t)=>e.filter(e=>{var t,r;return(null===(t=e.subgroups)||void 0===t?void 0:t.length)||(null===(r=e.classes)||void 0===r?void 0:r.length)}).map(e=>{var r;return{...e,class",
+      "id": "C-layer-group"
+    }
+  ]
+}

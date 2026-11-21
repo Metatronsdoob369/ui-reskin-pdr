@@ -1,0 +1,6264 @@
+{
+  "captured_at": "2026-11-21T02:08:51.426Z",
+  "policy": "Endpoint shapes only. Raster imagery and mesh payloads were aborted and not stored. Secret query values are redacted. Counts are aggregated.",
+  "aborted_imagery": 299,
+  "aborted_mesh": 0,
+  "endpoints": [
+    {
+      "method": "GET",
+      "host": "b.6sc.co",
+      "path_template": "/v1/beacon/img.gif",
+      "query_keys": [
+        "cb",
+        "event",
+        "isIframe",
+        "m",
+        "pageURL",
+        "pageViewId",
+        "q",
+        "r",
+        "session={redacted}",
+        "svisitor",
+        "thirdParty",
+        "token={redacted}",
+        "v",
+        "v2",
+        "visitor",
+        "webTagId"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 35
+    },
+    {
+      "method": "POST",
+      "host": "bat.bing.com",
+      "path_template": "/actionp/{n}",
+      "query_keys": [
+        "Ver",
+        "asc",
+        "bo",
+        "cdb",
+        "evt",
+        "mid",
+        "src",
+        "ti",
+        "tm"
+      ],
+      "resource_type": "ping",
+      "disposition": "allowed",
+      "statuses": {
+        "204": 21
+      },
+      "content_types": {},
+      "count": 21
+    },
+    {
+      "method": "POST",
+      "host": "nm-mb-snowplow.nearmap.com",
+      "path_template": "/com.snowplowanalytics.snowplow/tp2",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 18
+      },
+      "content_types": {
+        "text/plain": 18
+      },
+      "count": 18
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/media/NearmapCircularTT_Bold-s.p.41bljdxgwl1kc.woff2",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 14
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/media/NearmapCircularTT_Regular-s.p.1dwsy5a581qz8.woff2",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 14
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/media/nearmap_nib_semibold_pro-s.p.0hq-mpkx0jk74.woff2",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 14
+    },
+    {
+      "method": "GET",
+      "host": "bat.bing.com",
+      "path_template": "/action/{n}",
+      "query_keys": [
+        "Ver",
+        "asc",
+        "bo",
+        "cdb",
+        "evt",
+        "lg",
+        "lt",
+        "mid",
+        "msclkid",
+        "nwd",
+        "p",
+        "pi",
+        "r",
+        "rn",
+        "sc",
+        "sh",
+        "sid",
+        "sv",
+        "sw",
+        "ti",
+        "tl",
+        "tm",
+        "vid",
+        "vids"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 14
+    },
+    {
+      "method": "POST",
+      "host": "q.clarity.ms",
+      "path_template": "/collect",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "204": 14
+      },
+      "content_types": {},
+      "count": 14
+    },
+    {
+      "method": "POST",
+      "host": "analytics.google.com",
+      "path_template": "/g/collect",
+      "query_keys": [
+        "_eu",
+        "_fv",
+        "_gaz",
+        "_nsi",
+        "_p",
+        "_s",
+        "_ss",
+        "_tu",
+        "cid",
+        "dl",
+        "dma",
+        "dt",
+        "ecid",
+        "en",
+        "frm",
+        "gaf",
+        "gcd",
+        "gcs",
+        "gtm",
+        "ir",
+        "npa",
+        "pscdl",
+        "rcb",
+        "sct",
+        "seg",
+        "sid",
+        "sr",
+        "tag_exp",
+        "tfd",
+        "tid",
+        "uaa",
+        "uab",
+        "uafvl",
+        "uam",
+        "uamb",
+        "uap",
+        "uapv",
+        "uaw",
+        "ul",
+        "v"
+      ],
+      "resource_type": "fetch",
+      "disposition": "allowed",
+      "statuses": {
+        "204": 9
+      },
+      "content_types": {
+        "text/plain": 9
+      },
+      "count": 9
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3y_kzwcywsmx7.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/css": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/scripttemplates/otSDKStub.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/consent/{uuid}/OtAutoBlock.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/648x498/fb8923dd36/labs-lockup-thumbnail-split-content.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3ue1_7h9znp-w.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2p1gzl7d5dy_3.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/421c_el12128q.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3516nv78vffqj.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3ci335c3dgcog.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/turbopack-2sghhbgr7kmx4.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/38tf53x38de37.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/45231z3tee4to.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "www.googletagmanager.com",
+      "path_template": "/gtm.js",
+      "query_keys": [
+        "id"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1q4voxt4lc57r.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2oh3gcmt6e_a_.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1-ws0z0jruco0.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2wb59cz5791ca.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2od9mf9expk1-.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/282z_x5mk03b_.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0zw5f-twbmqhw.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3q8x6r8b5cpus.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/consent/{uuid}/019ec926-e858-7e92-abed-ba8ffcf020e2.json",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/json": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2llwgpt4zpwlk.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2vks9de_nlq63.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/118dkvkk0us6t.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0-t6qv47mqv9t.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/220d2lvdqsjk-.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0xhrvxu8cora6.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2c91-sb_tql52.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/458_1ox64lc3u.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/205c3si__5qwn.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1e13p94tk4-iw.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0gxh6rfsfeklv.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1_dpycotur7lc.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1djbudty2fqbp.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/40x40/2ded2a9310/integrations-apis-icon.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "geolocation.onetrust.com",
+      "path_template": "/cookieconsentpub/v1/geo/location",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/json": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/scripttemplates/202606.1.0/otBannerSdk.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/consent/{uuid}/{uuid}/en.json",
+      "query_keys": [],
+      "resource_type": "fetch",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/json": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/scripttemplates/202606.1.0/assets/otCommonStyles.css",
+      "query_keys": [],
+      "resource_type": "fetch",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/css": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/scripttemplates/202606.1.0/assets/v2/otPcCenter.json",
+      "query_keys": [],
+      "resource_type": "fetch",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/json": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/scripttemplates/202606.1.0/assets/otFlat.json",
+      "query_keys": [],
+      "resource_type": "fetch",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/json": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/logos/static/ot_close.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/logos/static/ot_guard_logo.svg",
+      "query_keys": [],
+      "resource_type": "fetch",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/logos/{uuid}/{uuid}/{uuid}/Nearmap_Logo_Blue.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.cookielaw.org",
+      "path_template": "/logos/static/powered_by_logo.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "www.googletagmanager.com",
+      "path_template": "/gtag/js",
+      "query_keys": [
+        "cx",
+        "gtm",
+        "id"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "snap.licdn.com",
+      "path_template": "/li.lms-analytics/insight.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "js.hs-scripts.com",
+      "path_template": "/20344665.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "px.ads.linkedin.com",
+      "path_template": "/collect",
+      "query_keys": [
+        "fmt",
+        "li_adsId",
+        "pageLoadId",
+        "pid",
+        "time",
+        "url",
+        "v"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "pulse.clickguard.com",
+      "path_template": "/s/acctftNer1Kbs/astzmN4Lj0XVB",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "tags.srv.stackadapt.com",
+      "path_template": "/events.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "tags.srv.stackadapt.com",
+      "path_template": "/sa.jpeg",
+      "query_keys": [],
+      "resource_type": "fetch",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "www.redditstatic.com",
+      "path_template": "/ads/pixel.js",
+      "query_keys": [
+        "pixel_id"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "www.clarity.ms",
+      "path_template": "/tag/o60bttjxyf",
+      "query_keys": [
+        "ref"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/x-javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "c.clarity.ms",
+      "path_template": "/c.gif",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "j.6sc.co",
+      "path_template": "/j/89afa7ab-7036-4257-a1fa-3b0e9704598f.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cdn.jsdelivr.net",
+      "path_template": "/npm/@snowplow/javascript-tracker@3.23/dist/sp.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "tags.srv.stackadapt.com",
+      "path_template": "/sa.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/css": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "connect.facebook.net",
+      "path_template": "/en_US/fbevents.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/x-javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "tags.srv.stackadapt.com",
+      "path_template": "/saq_pxl",
+      "query_keys": [
+        "host",
+        "is_js",
+        "l_src",
+        "l_src_d",
+        "landing_url",
+        "sa-user-id",
+        "sa-user-id-v2",
+        "sa-user-id-v4",
+        "sa_conv_data_css_value",
+        "sa_conv_data_image_value",
+        "shop",
+        "t",
+        "tip",
+        "u_src",
+        "u_src_d",
+        "uid"
+      ],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/plain": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "j.6sc.co",
+      "path_template": "/6si.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "munchkin.marketo.net",
+      "path_template": "/munchkin.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/x-javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "munchkin.marketo.net",
+      "path_template": "/{n}/munchkin.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/x-javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "connect.facebook.net",
+      "path_template": "/signals/config/{n}",
+      "query_keys": [
+        "domain",
+        "ex_m",
+        "hme",
+        "r",
+        "v"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/x-javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "js.hs-analytics.net",
+      "path_template": "/analytics/{n}/20344665.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "js.hsadspixel.net",
+      "path_template": "/pixels.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "POST",
+      "host": "px.ads.linkedin.com",
+      "path_template": "/wa/",
+      "query_keys": [
+        "fmt",
+        "medium"
+      ],
+      "resource_type": "fetch",
+      "disposition": "allowed",
+      "statuses": {
+        "204": 7
+      },
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "js.hscollectedforms.net",
+      "path_template": "/collectedforms.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "POST",
+      "host": "pulse.clickguard.com",
+      "path_template": "/ot/acctftNer1Kbs/astzmN4Lj0XVB",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "POST",
+      "host": "alb.reddit.com",
+      "path_template": "/rp",
+      "query_keys": [
+        "event",
+        "id"
+      ],
+      "resource_type": "fetch",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/plain": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "track.hubspot.com",
+      "path_template": "/__ptq.gif",
+      "query_keys": [
+        "a",
+        "cc",
+        "cd",
+        "ce",
+        "cs",
+        "cts",
+        "k",
+        "ln",
+        "nc",
+        "pu",
+        "rcu",
+        "sd",
+        "t",
+        "v",
+        "vi"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "js.hs-banner.com",
+      "path_template": "/v2/{n}/banner.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "ipv6.6sc.co",
+      "path_template": "/",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/html": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "scripts.clarity.ms",
+      "path_template": "/0.8.77/clarity.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "forms.hscollectedforms.net",
+      "path_template": "/collected-forms/v1/config/json",
+      "query_keys": [
+        "portalId",
+        "utk"
+      ],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/json": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "api.hubapi.com",
+      "path_template": "/hs-script-loader-public/v2/config/pixels-and-events/json",
+      "query_keys": [
+        "portalId"
+      ],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/json": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "bat.bing.com",
+      "path_template": "/bat.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "bat.bing.com",
+      "path_template": "/p/action/5510949.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "bat.bing.com",
+      "path_template": "/p/action/5660535.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "application/javascript": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "POST",
+      "host": "133-oss-335.mktoresp.com",
+      "path_template": "/webevents/visitWebPage",
+      "query_keys": [
+        "_mchCn",
+        "_mchEcid",
+        "_mchHa",
+        "_mchHo",
+        "_mchId",
+        "_mchNc",
+        "_mchPc",
+        "_mchPo",
+        "_mchQp",
+        "_mchRe",
+        "_mchRu",
+        "_mchTk",
+        "_mchVr"
+      ],
+      "resource_type": "ping",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 7
+      },
+      "content_types": {
+        "text/plain": 7
+      },
+      "count": 7
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2xoe3l6tycd--.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 6
+      },
+      "content_types": {
+        "text/javascript": 6
+      },
+      "count": 6
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0uv51smp_p2qr.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 6
+      },
+      "content_types": {
+        "text/javascript": 6
+      },
+      "count": 6
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2hc1d2s9jmqy5.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 6
+      },
+      "content_types": {
+        "text/javascript": 6
+      },
+      "count": 6
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1qz48d7nj4rfa.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 6
+      },
+      "content_types": {
+        "text/javascript": 6
+      },
+      "count": 6
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0zi29xha4gusp.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "text/javascript": 5
+      },
+      "count": 5
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2k5mwi4vtys92.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "text/javascript": 5
+      },
+      "count": 5
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0bkxlins-f24e.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "text/javascript": 5
+      },
+      "count": 5
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1qhk5iatrng7o.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "text/javascript": 5
+      },
+      "count": 5
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3nkr-koutcvhf.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 5
+      },
+      "content_types": {
+        "text/javascript": 5
+      },
+      "count": 5
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1ded01j7ly4q5.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "text/javascript": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/29wh6y0xmeu-e.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "text/javascript": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1cy2k1nl2skec.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "text/javascript": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/35khw9se9d09a.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "text/javascript": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/22r45i7cmhs_4.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "text/css": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/40kr6fp9k4zsg.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "text/css": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2rw2tl7qtpaf7.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "text/javascript": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1-a-3yj2xloyf.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "text/javascript": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0x7cx8msg068q.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "text/javascript": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "esp.aptrinsic.com",
+      "path_template": "/rte/v1/command",
+      "query_keys": [
+        "ai",
+        "cb",
+        "ep",
+        "et",
+        "ha",
+        "ho",
+        "p",
+        "pa",
+        "pt",
+        "q",
+        "rf",
+        "s",
+        "sc",
+        "sch",
+        "scw",
+        "sv",
+        "v",
+        "vt"
+      ],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 4
+      },
+      "content_types": {
+        "application/json": 4
+      },
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/connect/authorize",
+      "query_keys": [
+        "client_id",
+        "code_challenge",
+        "code_challenge_method",
+        "prompt",
+        "redirect_uri",
+        "response_type",
+        "scope",
+        "state"
+      ],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "302": 4
+      },
+      "content_types": {},
+      "count": 4
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/866a0a532c/imagery-homepage-us.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/5400x4320/56dc96f271/insurance-home-page-logos.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/441cef2813/ai-layers-development-gif-v1.gif/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/486702ab5b/comprehensive-coverage-mapbrowser.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1iaj862atgmia.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 3
+      },
+      "content_types": {
+        "text/javascript": 3
+      },
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2meyfsywgc7_f.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 3
+      },
+      "content_types": {
+        "text/javascript": 3
+      },
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1973x1268/4deebad4ea/aerial-image-source-of-truth.jpg/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/63850332c6/obliques-flickthrough.gif/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/94d8f6eafc/insights-us-perils.jpg/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/c85a3f29c5/nearmap-au-solutions-commercial-roofing-high-frequency-imagery.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/92fae7c5cc/verisk-logo-block.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 3
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/media/active_tab.004q4ofcnt3s2.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/x/2cb3572273/homepage-house-animation-us.mp4",
+      "query_keys": [],
+      "resource_type": "media",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/x/4cfd1910a0/nearmap-homepage-video-v1-us.mp4",
+      "query_keys": [],
+      "resource_type": "media",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3f3htqndbmxu_.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/javascript": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/26espxxauzud8.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/javascript": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/28mti8iro03n9.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/javascript": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "c.6sc.co",
+      "path_template": "/",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1,
+        "302": 1
+      },
+      "content_types": {
+        "text/plain": 1
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/2432x1292/aa50cf814f/product-hero-image-mapbrowser-2026-2.png/m/fit-in/1280x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x997/d0cbff11fe/timeline_optimized.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/32f724052c/image-types_optimized.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1297x996/47046b8419/team-collaboration-mapbrowser.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/3e579ce49e/ai-detection-layers-mapbrowser.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/72bd0f73da/large-scale-2d-export-mapbrowser.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/83517a8faa/property-insights-mapbrowser.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/f1451dd56b/marker-list-mapbrowser.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1552x900/35bcb753d9/hntb_customer.png/m/fit-in/1024x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1200x900/bc40f587c4/hntb_aerial.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/media/curiosity-extended-background-blue-min.2sewhl63t-i-s.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x120/9a6875984d/measure-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/2560x1791/2b1abc5a49/epsg3857_date20230708_lat37-619236_lon-122-384148_mpp0-037_optimised.webp/m/fit-in/1440x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/600x450/72b7ec386e/panning-panorama.gif/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/400x400/5ad394b54c/tilt.gif/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/0829635e77/nir-comparison-with-vertical-imagery.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/2772x1348/ddd12160e1/aerial-mapping-software-california-us-2.jpg/m/fit-in/1440x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1600x1143/a9ed4d5e6f/aerial-data-source-of-truth.jpeg/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/df01652616/cbbel.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/8dee2ec8b0/aerialytics-nearmap-aerial-images.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/c571406467/kin.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3gzn2e70lj5_0.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/javascript": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0fk4krxcy0goy.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/javascript": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/1ed2507592/inspect-from-your-desk.jpg/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/2374x1440/f9bd842d00/ai-layers.png/m/fit-in/1024x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0800fknjqqjj9.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/javascript": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/848x1164/46e322eda2/insights-overview-hero-left.jpg/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/2432x1294/2a4080044b/nearmap-au-products-insight-overview.jpg/m/fit-in/1024x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/bf65bb3723/insights-us-wildfire-defenisble-space.jpg/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/b916a49705/roof-exterior-measurements-residential-evanston.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/ec25c86f84/impact-response-2.jpg/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1296x996/44a18446c4/insights-us-ai.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/media/curiosity-extended-background-dark-min.2wmspfkebj1ef.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/2432x1294/eac815b51a/api_integrations_header.jpg/m/fit-in/1280x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "web-sdk.aptrinsic.com",
+      "path_template": "/api/aptrinsic.js",
+      "query_keys": [
+        "a"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/javascript": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "esp.aptrinsic.com",
+      "path_template": "/rte/v3/configuration",
+      "query_keys": [
+        "p"
+      ],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "web-sdk.aptrinsic.com",
+      "path_template": "/style.css",
+      "query_keys": [
+        "a"
+      ],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/css": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "esp.aptrinsic.com",
+      "path_template": "/rte/api/v1/feature/client",
+      "query_keys": [
+        "ai",
+        "p",
+        "s",
+        "sv",
+        "v",
+        "vt",
+        "wsv"
+      ],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "fonts.googleapis.com",
+      "path_template": "/css2",
+      "query_keys": [
+        "family"
+      ],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/css": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "esp.aptrinsic.com",
+      "path_template": "/rte/v2/inapp",
+      "query_keys": [
+        "ai",
+        "cb",
+        "gcx",
+        "ha",
+        "ho",
+        "p",
+        "pa",
+        "q",
+        "s",
+        "sc",
+        "sv",
+        "u",
+        "v",
+        "vt"
+      ],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "204": 2
+      },
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/61d85bfd6750caf451c6.gif",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "app.launchdarkly.com",
+      "path_template": "/sdk/goals/{hex}",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "app.launchdarkly.com",
+      "path_template": "/sdk/evalx/{hex}/contexts/{long}",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/.well-known/openid-configuration",
+      "query_keys": [],
+      "resource_type": "fetch",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "clientstream.launchdarkly.com",
+      "path_template": "/eval/{hex}/{long}",
+      "query_keys": [],
+      "resource_type": "eventsource",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/event-stream": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "POST",
+      "host": "events.launchdarkly.com",
+      "path_template": "/events/bulk/{hex}",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "202": 2
+      },
+      "content_types": {
+        "application/json": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/login",
+      "query_keys": [
+        "signin"
+      ],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/html": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/Content/logo.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/Content/warning.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/Content/error.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/Content/arrow_back.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/assets/styles.min.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/css": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/Content/style.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/css": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/Content/login.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/javascript": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/Content/nearmap-nib-semibold-pro.woff2",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/Content/NearmapCircular-Regular.otf",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "admin.nearmap.com",
+      "path_template": "/api/identityserver/v1/assets/scripts.2.9.0.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 2
+      },
+      "content_types": {
+        "text/javascript": 2
+      },
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/61d85bfd6750caf451c6.gif",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1818x968/c34fbaa21a/customerstorytile_cityofeastvale.png/m/fit-in/1280x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/4b8e2aedf3/eastvale-california-high-resolution-aerial-image-capture.jpg/m/fit-in/1024x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/c55d4fb79f/los-angeles-geospatial-aerial-maps-before.jpg/m/fit-in/1024x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/487fd1ef33/high-quality-aerial-photography-los-angeles-california.jpg/m/fit-in/1024x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/cdn-cgi/image/quality=80,format=auto,fit=scale-down,height=1600,width=1600/{n}/uploads/CJ7Z717LYQ3I/nearmap-texture-clarity-darkblue-15grid-rgb-300dpi.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 2
+    },
+    {
+      "method": "GET",
+      "host": "www.nearmap.com",
+      "path_template": "/",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/592x442/31518d9824/betterview-rsi-in-ft.png/m/fit-in/320x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/592x442/7723879c66/mapbrowser-oblique-view-construction-site.png/m/fit-in/320x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/592x442/ecbc5cab25/roof-exterior-measurements.png/m/fit-in/320x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/592x442/07128c175e/impactresponse-fire.png/m/fit-in/320x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1200x900/d770d2d95c/nearmap-reach-desktop-week-2.png/m/fit-in/640x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1200x800/31f0081106/accelerating-claims-response-tornado.png/m/fit-in/320x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1920x1536/a0451b3800/accelerating-claims-response-tornado.png/m/fit-in/320x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/592x442/e0a583b0c1/openly-customer-story.png/m/fit-in/320x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/1200x800/a30602964d/accelerating-claims-response.png/m/fit-in/320x0/filters:quality(85)",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/130x131/6781a45813/regularlyupdated-white.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x120/5a365e723b/peril-risk-white.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x121/1221f6da9e/global-white.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x121/dbc758d3ee/cloud-white.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/124x121/2d0dd392a6/aerial-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x120/ccdcdeb0ec/ai-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x121/9a4df3bfa2/crystal-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1yt5a99u-eyig.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3px79zyw4rho3.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3yejuoz43-1zl.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/34dk_ei6j_zxy.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2-3g5-hv0kyyo.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/087ops2l1y7-c.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1e7-4rnhu5ii5.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1oy8divifv3g4.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/191mv6ynliymu.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/06xmwioe71jjk.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0diozk2qbsct6.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "host": "stats.g.doubleclick.net",
+      "path_template": "/g/collect",
+      "query_keys": [
+        "aip",
+        "cid",
+        "dma",
+        "frm",
+        "gcd",
+        "gcs",
+        "gtm",
+        "npa",
+        "rcb",
+        "tag_exp",
+        "tid",
+        "v"
+      ],
+      "resource_type": "ping",
+      "disposition": "allowed",
+      "statuses": {
+        "204": 1
+      },
+      "content_types": {
+        "text/plain": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "c.6sc.co",
+      "path_template": "/refresh",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "302": 1
+      },
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "secure.adnxs.com",
+      "path_template": "/getuidj",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "epsilon.6sense.com",
+      "path_template": "/v3/company/details",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "www.nearmap.com",
+      "path_template": "/products/mapbrowser",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/367f706973/esri-white.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/9d117cb908/bentley-white.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/d3b86adf01/autodesk-white.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/ee370e8387/cesium-white.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/527eb45b5f/vertigis-white.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/753b4fe0cb/citywork-white.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/42373f180b/hntb.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/124x121/d1d824b035/aerial-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x120/3eb0e6ccbe/export-image-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2q48x9xpyvk94.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0ky70k-zouhxa.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "www.nearmap.com",
+      "path_template": "/products/imagery",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x120/93ab17b621/rotation-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/130x130/71f2886eae/regularlyupdated-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1di94z9nfjbxt.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/24tj0jp59c5ou.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1v6-29f9r7lbr.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1_5o3l43omchb.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/21k-kw3yjw2y9.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1rnvbat4xy018.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/223s6_zyt2wlh.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "www.nearmap.com",
+      "path_template": "/ai-insights",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/30jweogugs8xw.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3p51fwz6-t80x.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/33wipo2j7u6mf.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3hkcus20t-zlp.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/309hooiihr58l.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "forms.hsforms.com",
+      "path_template": "/embed/v3/counters.gif",
+      "query_keys": [
+        "count",
+        "key"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "www.nearmap.com",
+      "path_template": "/products/insights",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/214x96/41fa12afed/city-of-kelowna.svg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x120/24d596f514/magnifying-glass-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x120/de565d8f52/business-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "a-us.storyblok.com",
+      "path_template": "/f/{n}/120x120/{n}/global-blue.svg",
+      "query_keys": [
+        "q",
+        "w"
+      ],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/1ow1ed29p1uwj.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/11wep--uq_rtq.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "www.nearmap.com",
+      "path_template": "/products/integrations-apis",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3pujr8c9ydac9.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0tlremus7pcqr.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "302": 1
+      },
+      "content_types": {
+        "application/xml": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/app.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/css": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/cesium-f4e1cf94d34d9122d042.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/runtime-cd5e34cdc7ad01230fb6.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/libs-f810ea1fa767dbb051ab.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/app-af97ece3144311838b80.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/vendor-0c7de81280253e420c59.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/0110a49e2ac7aa13bac6.woff2",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/ddb11c7ba45b39e69fc3.woff",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/629d821ceb63d9a0fbfe.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/silent_renew.html",
+      "query_keys": [
+        "error",
+        "state"
+      ],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/maps/silent-8263e37d8ad19221103d.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "host": "events.launchdarkly.com",
+      "path_template": "/events/diagnostic/{hex}",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "202": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "302": 1
+      },
+      "content_types": {
+        "application/xml": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/runtime-bdfff4f1eb9790f800f4.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/vendor.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/css": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/libs-25849cd97e3f60986168.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/7-a7db0eda32d41f59dff1.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/app-2d014832b6d8e90e7e1e.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/vendor-ebbbabafc2ea7694732a.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/0110a49e2ac7aa13bac6.woff2",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/ddb11c7ba45b39e69fc3.woff",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/silent_renew.html",
+      "query_keys": [
+        "error",
+        "state"
+      ],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/ce293afc8df6f75a7c5d.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/roof-assessment/silent-c1f4f6c658906effeb58.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "www.nearmap.com",
+      "path_template": "/customer-stories/aerial-imagery-helps-eastvale-plan-and-develop",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/445g2f-a2kpna.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2sr4xgyxkj06e.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/44pg3zo6-8t_h.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/3jcn59mdpnihh.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/0v8_gyr98xp1p.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cf.nmws.nearmap.com",
+      "path_template": "/static/_next/static/chunks/2bbs6joqqud7h.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/",
+      "query_keys": [],
+      "resource_type": "document",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/html": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/rolldown-runtime.BCiCTKAo.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/assets/titlebar.DclXLQga.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/css": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/dashboard/hooks.DYx8YSlc.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/HtmlWidget.Cmgm7NRh.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/vendor/react-core.CdmgS55K.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/vendor/lodash.D0wUy0xV.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/Banner.BBkU70PA.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/BannerWidget.DPtLWKbR.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/WidgetLayout.D8RnRTct.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/Section.DGUnF7yo.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/types.EZgulzzl.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/Draft.hooks.BwLDVueb.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/postFieldMappingRichUtils.Dz_x6aZa.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/dashboard/comment.s9hDpMfF.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/dashboard/MembersSearchDomain.BPY9IYIx.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/FilterFrame.0LlLOJhC.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/SearchFormContext.DQauPKfQ.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/clearSearchFilterUtils.jJXhBVRb.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/FramedModal.CgBaL6_m.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/Result.C4PGH2pl.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/ListItem.Ci_8xSMa.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/ListItem.styles.CDklqZcW.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/OriginalPostAsset.D3mfX7cZ.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/ContentItem.C3o2xS3n.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/Reactions.variables.BdS-v_Oi.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/ContributionItem.variables.BLyVBK6q.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/HomeWidgetContainer.BYOQ81rG.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/PostMetaAsset.DMcfWq91.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/guestPreviewUtils.XRstoqy3.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/CreateCommentAsset.DgjfLwav.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/SuggestedAnswerItem.YTKnF94P.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/CommentEditor.-c7TF-8y.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/CommunityPostTypeFilter.C9GaPpjx.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/CommentOptionsMenu.hyE2wkgj.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/CommentsBulkActionsContext.DJ0gY4-E.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/CreatePostFormAsset.3yAtBHDS.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/CommentsBulkActions.classes.Bt8QffSq.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/ContentItemAttachment.DlQ_-tHG.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/CommentEdit.CM_1yCCk.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/DraftFormFooterContent.BteY1voX.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/CreatePostFormAsset.utils.CFBulF36.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/TagInput.BnP8y_Jz.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/AttachmentLayout.D8emfOUo.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/vanilla/DraftScheduleModal.BGVZvFsf.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/QnA/CommentOptionsChangeStatus.BfruSnYF.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/ideation/DiscussionOptionEditIdea.CzInz7Ig.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/dashboard/PlacesSearchTypeFilter.CF_stH18.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/ArticleTagTrigger.Cl8rU1-9.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/ArticleConvertDiscussionOption.CRiIvoTT.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/KbErrorPage.733gzNB1.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/KnowledgeSearchProvider.8SEW9lnS.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/EditorRoute.AO3QTUOa.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/KnowledgeBases.context.yfq-OAaP.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/searchConstants.D4d7d9jz.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/knowledgeBaseTypes.bYUT6jjp.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/ArticleMenu.DJjGj6qu.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/Articles.context.BqaxMEnv.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/pageRoutes.CCwdnjwD.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/InsertUpdateMetas.DsvwHh80.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/PageTitle.vLZGzmMq.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/OtherLanguagesPlaceHolder.B_FTqPQZ.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/RelatedArticlesPlaceholder.NO6tf9io.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/Navigation.NF-aZnUL.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/GuideOverviewAsset.BSTHOZZ2.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/knowledge/Navigation.context.M8vXsfyD.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/ElasticSearch/common.7SbJZte5.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/layouts.Oc6s0upx.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cdnjs.cloudflare.com",
+      "path_template": "/ajax/libs/font-awesome/5.15.1/css/all.min.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/css": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/Jira/layouts.0aWMaXoO.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/FederatedSearch/common.Ci_v8AYB.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/NoIndex/layouts.DoXeVnRt.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/Online/layouts.Bov6A2fP.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/Polls/common.DtvWRO2J.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/Polls/layouts.BOK-dQUI.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/QnA/common.Bd5Uwfry.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/QnA/layouts.GaLs3t2G.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/Ranks/common.D16yMuiH.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/Warnings2/common.CWj1MMYE.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/Warnings2/layouts.DfLZU3Hi.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/badges/common.CVG8uym5.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/ideation/common.gH1sIfFz.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/ideation/layouts.BjXNOEWP.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/knowledge/common.CG24SViB.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/knowledge/layouts.DhKTBLge.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/vanillaanalytics/common.LtIT_F87.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/entries/addons/vanillaanalytics/layouts.C_D4ru42.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/api/v2/themes/{n}/assets/javascript.js",
+      "query_keys": [
+        "v"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/api/v2/locales/en/translations.js",
+      "query_keys": [
+        "h",
+        "includeOverrides"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/dist/v2/layouts/chunks/addons/dashboard/titlebar.CW_fR45s.min.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/x-javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/GHBFKAY2FDGI/nearmaplogo-blue.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/CircularXXWeb-Bold.woff2",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/CircularXXWeb-Regular.woff2",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "query_keys": [
+        "ray"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "302": 1
+      },
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/CircularXXWeb-Bold.woff",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/CircularXXWeb-Regular.woff",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/NearmapCircularTT-Bold.ttf",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/NearmapCircularTT-Regular.ttf",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/VC9FBKD8XFNJ/pictogramlayers-crystal.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/IVXI4KX99MH0/docs.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/FM9IIH7ANJ89/apidocs.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/Z808JFD9UPFA/pictogramlayers-discussions.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/7F8MNAU3M64J/support.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/8AXM21LZNU9G/mb-grad.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/6TISF4JPRBIF/mb-measure.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/1B0Y355NCOIK/mb-share.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/SRHPWBLL4WY7/roof-assessment-hero-clear-281-29.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/O634OJWPCT6T/roof-assessment-view-site-detections.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/55PHBPP2UKD6/roof-assessment-generate-roof-condition-report.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/1GXUW3BER3C4/bvplatform.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/4O0ZNO1RT3KF/pintv2.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/5P1413LCWAPL/bvupload.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/2Q0PO6E2HN4Y/apisgsg.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/4R63OLWWWGOY/apiauth.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "image2url.com",
+      "path_template": "/images/1763949905397-18c50d7a-fb14-4c71-8269-b9544b3eb8a3.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/9LHHLKF7K1AN/myaccuser.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/DFNDO4M8CFF5/myaccadmin.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/3A5NSWHIMHKU/myaccusage.jpg",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/907CNXCUTF3Y/mb.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/BA7JM44MX1KL/roofassessment.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/TRFN81MA71ZL/bv.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/9EOS98UKOCH1/content.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/2KTABBITHKGD/integration.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/XYYO070BA2J1/api.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/T6AP7XIZTK4V/account.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/7HLA6OL34UE6/faq.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "us.v-cdn.net",
+      "path_template": "/{n}/uploads/PO2J4WSYBZVJ/troubleshooting.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "image2url.com",
+      "path_template": "/images/1764021475403-a0127b61-005b-4e29-a07b-10f53669f577.png",
+      "query_keys": [],
+      "resource_type": "image",
+      "disposition": "aborted-imagery",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "help.nearmap.com",
+      "path_template": "/cdn-cgi/challenge-platform/h/b/scripts/jsd/f8df4d4a0cd6/main.js",
+      "query_keys": [
+        "ray"
+      ],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "host": "help.nearmap.com",
+      "path_template": "/cdn-cgi/challenge-platform/h/b/jsd/oneshot/f8df4d4a0cd6/0.13167385231646422:1795224032:RBmH2DogC_0vOe4Jo9DxrDTZ61S9s0XDu5i9lZHvhE0/{hex}",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/plain": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "host": "help.nearmap.com",
+      "path_template": "/api/v2/tick",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "201": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "nebula-cdn.kampyle.com",
+      "path_template": "/au/wau/{n}/onsite/embed.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "use.fontawesome.com",
+      "path_template": "/releases/v6.1.1/css/all.css",
+      "query_keys": [],
+      "resource_type": "stylesheet",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/css": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "use.fontawesome.com",
+      "path_template": "/releases/v6.1.1/webfonts/fa-brands-400.woff2",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "cdn.decibelinsight.net",
+      "path_template": "/i/{n}/{n}/di.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "use.fontawesome.com",
+      "path_template": "/releases/v6.1.1/webfonts/fa-brands-400.ttf",
+      "query_keys": [],
+      "resource_type": "font",
+      "disposition": "aborted-font",
+      "statuses": {},
+      "content_types": {},
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "nebula-cdn.kampyle.com",
+      "path_template": "/au/wau/{n}/onsite/generic1785661282594.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "nebula-cdn.kampyle.com",
+      "path_template": "/au/wau/{n}/onsite/onsiteData1785661282519.json",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "GET",
+      "host": "apps.nearmap.com",
+      "path_template": "/sp.js",
+      "query_keys": [],
+      "resource_type": "script",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "text/javascript": 1
+      },
+      "count": 1
+    },
+    {
+      "method": "POST",
+      "host": "analytics-fe.digital-cloud-syd1.medallia.com.au",
+      "path_template": "/api/web/events",
+      "query_keys": [],
+      "resource_type": "xhr",
+      "disposition": "allowed",
+      "statuses": {
+        "200": 1
+      },
+      "content_types": {
+        "application/json": 1
+      },
+      "count": 1
+    }
+  ]
+}
