@@ -58,6 +58,7 @@ not_this_repo:
   - Does not nest vendor SDKs.
 
 critical_decisions:
+  - 2026-11-20: Nearmap capability analysis lives in examples/nearmap-analysis (branch wf/nearmap-rea-analysis). Public MapBrowser JS only. Raw bundles and REA evidence stay in gitignored workspace/nearmap/. No native target, so Ghidra was not run.
   - 2026-11-02: Skill created with repo, web, and recovered modes; Playwright-backed web-extract; REA handoff; GTheme support.
   - 2026-11-03: High-level inventory path added (PR #1). Worked examples: Cosine Astro and Signal Next.js.
   - 2026-11-05: PR #1 merged to main (286ba532) — "feat: high-level re-skin inventory and example PDRs".
